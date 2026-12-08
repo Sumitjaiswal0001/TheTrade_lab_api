@@ -280,15 +280,6 @@ namespace ProjectAPI.Controllers.api
         public ExpandoObject Register(RequestModel requestModel)
         {
             dynamic response = new ExpandoObject();
-            string clientIp = HttpContext.Current != null ? HttpContext.Current.Request.ServerVariables["REMOTE_ADDR"] : "unknown";
-            string throttleKey = "reg_ip:" + clientIp;
-            var rateLimit = LoginRateLimiter.CheckRateLimit(throttleKey);
-            if (rateLimit.IsThrottled)
-            {
-                response.Message = rateLimit.Message;
-                response.IsThrottled = true;
-                return response;
-            }
 
             using (var dbContext = new MamtaNetralayEntities())
             using (var transaction = dbContext.Database.BeginTransaction())
@@ -384,7 +375,6 @@ namespace ProjectAPI.Controllers.api
                         staffLogin.UserName,
                         RoleId = 2
                     };
-                    LoginRateLimiter.RecordSuccessfulLogin(throttleKey);
                     response.Message = ConstantData.SuccessMessage;
                 }
                 catch (Exception ex)
@@ -401,14 +391,6 @@ namespace ProjectAPI.Controllers.api
         {
             dynamic response = new ExpandoObject();
             string clientIp = HttpContext.Current?.Request?.ServerVariables["REMOTE_ADDR"] ?? "unknown";
-            string throttleKey = $"login_ip:{clientIp}";
-            var rateLimit = LoginRateLimiter.CheckRateLimit(throttleKey);
-            if (rateLimit.IsThrottled)
-            {
-                response.Message = rateLimit.Message;
-                response.IsThrottled = true;
-                return response;
-            }
 
             MamtaNetralayEntities dbContext = new MamtaNetralayEntities();
             LoginLog loginLog = new LoginLog();
@@ -498,12 +480,10 @@ namespace ProjectAPI.Controllers.api
                 };
                 response.Token = Project.Security.AuthTokenService.GenerateToken(claims, signingKey);
                 response.ExpiresIn = lifetimeMinutes * 60;
-                LoginRateLimiter.RecordSuccessfulLogin(throttleKey);
                 response.Message = ConstantData.SuccessMessage;
             }
             catch (Exception ex)
             {
-                LoginRateLimiter.RecordFailedAttempt(throttleKey);
                 try
                 {
                     dbContext.LoginLogs.Add(loginLog);
