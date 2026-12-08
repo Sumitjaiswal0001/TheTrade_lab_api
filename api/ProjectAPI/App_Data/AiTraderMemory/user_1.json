@@ -1,0 +1,3752 @@
+{
+  "CallerId": 1,
+  "LatestBrainProfile": {
+    "CallerId": 1,
+    "TotalClosedTradesAnalyzed": 278,
+    "OpenPositionsCount": 0,
+    "StrategiesDefinedCount": 4,
+    "JournalNotesCount": 0,
+    "ReflectionsCount": 0,
+    "OverallWinRate": 29.50,
+    "TotalNetProfit": -1950.26,
+    "ProfitFactor": 0.74,
+    "ExpectancyPerTrade": -7.02,
+    "AverageHoldingMinutes": 64.4,
+    "PreferredDirection": "SHORT",
+    "PreferredSession": "London Session",
+    "WeakestSession": "Asian Session",
+    "PreferredInstrument": "XAUTUSD",
+    "BestSetupName": "Discretionary / Untagged",
+    "WeakestSetupName": "Discretionary / Untagged",
+    "LearningMaturityLevel": "DeeplyTrained",
+    "LearningProgressPercent": 100,
+    "SetupStats": [
+      {
+        "SetupName": "Discretionary / Untagged",
+        "StrategyId": null,
+        "TradeCount": 278,
+        "Wins": 82,
+        "Losses": 196,
+        "Breakevens": 0,
+        "WinRate": 29.50,
+        "NetProfit": -1950.26,
+        "ProfitFactor": 0.74,
+        "AverageRMultiple": -0.99,
+        "Expectancy": -7.02,
+        "MaxDrawdownPercent": 26.05,
+        "IsEdgePositive": false
+      }
+    ],
+    "SessionStats": [
+      {
+        "SessionName": "New York Session",
+        "TradeCount": 103,
+        "Wins": 34,
+        "Losses": 69,
+        "WinRate": 33.01,
+        "NetProfit": -183.69,
+        "ProfitFactor": 0.91,
+        "AverageRMultiple": -0.79
+      },
+      {
+        "SessionName": "London Session",
+        "TradeCount": 97,
+        "Wins": 34,
+        "Losses": 63,
+        "WinRate": 35.05,
+        "NetProfit": -38.06,
+        "ProfitFactor": 0.99,
+        "AverageRMultiple": -1.33
+      },
+      {
+        "SessionName": "Asian Session",
+        "TradeCount": 78,
+        "Wins": 14,
+        "Losses": 64,
+        "WinRate": 17.95,
+        "NetProfit": -1728.51,
+        "ProfitFactor": 0.38,
+        "AverageRMultiple": -0.86
+      }
+    ],
+    "InstrumentStats": [
+      {
+        "Symbol": "XAUTUSD",
+        "TradeCount": 262,
+        "Wins": 79,
+        "WinRate": 30.15,
+        "NetProfit": -1647.24,
+        "BuyWinRate": 27.62,
+        "SellWinRate": 31.85,
+        "BuyNetProfit": -1620.95,
+        "SellNetProfit": -26.29,
+        "AverageRMultiple": -1.00
+      },
+      {
+        "Symbol": "ETHUSD",
+        "TradeCount": 15,
+        "Wins": 2,
+        "WinRate": 13.33,
+        "NetProfit": -368.26,
+        "BuyWinRate": 50.0,
+        "SellWinRate": 7.69,
+        "BuyNetProfit": 1.75,
+        "SellNetProfit": -370.01,
+        "AverageRMultiple": 0.00
+      },
+      {
+        "Symbol": "PAXGUSD",
+        "TradeCount": 1,
+        "Wins": 1,
+        "WinRate": 100.0,
+        "NetProfit": 65.24,
+        "BuyWinRate": 100.0,
+        "SellWinRate": 0.0,
+        "BuyNetProfit": 65.24,
+        "SellNetProfit": 0.0,
+        "AverageRMultiple": 0.02
+      }
+    ],
+    "RecurringMistakes": [
+      {
+        "Tag": "NO_STOP_LOSS",
+        "Occurrences": 101,
+        "TotalPnlImpact": -52.78,
+        "PercentOfLosses": 51.5,
+        "RemediationAdvice": "Always define hard Stop Loss before entry validation."
+      },
+      {
+        "Tag": "REVENGE_REENTRY_UNDER_10M",
+        "Occurrences": 92,
+        "TotalPnlImpact": 375.75,
+        "PercentOfLosses": 46.9,
+        "RemediationAdvice": "Enforce a 15-minute cooldown after any closed losing trade."
+      },
+      {
+        "Tag": "OVERSIZED_LOSS_GT_1.8R",
+        "Occurrences": 8,
+        "TotalPnlImpact": -202.91,
+        "PercentOfLosses": 4.1,
+        "RemediationAdvice": "Honor original SL; never widen risk once inside a trade."
+      },
+      {
+        "Tag": "OVERLEVERAGED",
+        "Occurrences": 4,
+        "TotalPnlImpact": -237.05,
+        "PercentOfLosses": 2.0,
+        "RemediationAdvice": "Audit setup checklist before execution and log adherence notes."
+      },
+      {
+        "Tag": "PREMATURE_EXIT",
+        "Occurrences": 1,
+        "TotalPnlImpact": 121.80,
+        "PercentOfLosses": 0.5,
+        "RemediationAdvice": "Audit setup checklist before execution and log adherence notes."
+      }
+    ],
+    "RiskBehavior": {
+      "StopLossUsageRatePercent": 63.7,
+      "TakeProfitUsageRatePercent": 47.1,
+      "AverageRiskRewardPlanned": 15.20,
+      "AverageRealizedRMultiple": -0.99,
+      "AverageLotSize": 105.478,
+      "MaxLotSize": 250.000,
+      "OvertradingDaysCount": 17,
+      "RevengeTradeCount": 92,
+      "ExcessiveLossTradesCount": 8,
+      "MaxConsecutiveLosses": 30,
+      "CurrentStreak": 3,
+      "RiskAppetiteClassification": "Aggressive / Erratic",
+      "RiskDisciplineScore": 15
+    },
+    "TradingDna": {
+      "AverageWinningHoldMinutes": 173.7,
+      "AverageLosingHoldMinutes": 18.7,
+      "MostProfitableConditions": [
+        "XAUTUSD SELL in New York Session: 63 trades, 36.5% WR, +$397.76",
+        "XAUTUSD SELL in London Session: 50 trades, 36% WR, +$72.83",
+        "PAXGUSD BUY in London Session: 1 trades, 100% WR, +$65.24",
+        "ETHUSD BUY in London Session: 1 trades, 100% WR, +$2.85"
+      ],
+      "MostCommonLosingConditions": [
+        "XAUTUSD BUY in Asian Session: 32 trades, 15.6% WR, $-1170",
+        "XAUTUSD SELL in Asian Session: 44 trades, 20.5% WR, $-496.88",
+        "XAUTUSD BUY in New York Session: 31 trades, 32.3% WR, $-343.7",
+        "ETHUSD SELL in New York Session: 8 trades, 12.5% WR, $-236.65"
+      ],
+      "BestTradingSessions": [],
+      "PreferredTimeframes": [
+        "15m / 5m",
+        "1h / 15m",
+        "M15"
+      ],
+      "MostReliableEntryConfirmations": [],
+      "RecurringDisciplineViolations": [
+        "NO_STOP_LOSS: 101x ($-52.78 impact)",
+        "REVENGE_REENTRY_UNDER_10M: 92x ($375.75 impact)",
+        "OVERSIZED_LOSS_GT_1.8R: 8x ($-202.91 impact)",
+        "OVERLEVERAGED: 4x ($-237.05 impact)",
+        "PREMATURE_EXIT: 1x ($121.8 impact)"
+      ],
+      "HistoricalRiskRewardTendencies": [
+        "Avg Planned R:R: 15.2R | Avg Realized R: -0.99R",
+        "Stop-Loss Coverage: 63.7% | Take-Profit Coverage: 47.1%"
+      ],
+      "EntryExitPatterns": [
+        "Winning trades held avg 173.7m vs losing trades 18.7m."
+      ],
+      "ObservedFacts": [
+        "Completed trades: 278 | Open excluded: 0",
+        "Win Rate: 29.5% | Profit Factor: 0.74 | Expectancy: $-7.02",
+        "Preferred Direction: SHORT | Top Session: London Session"
+      ],
+      "AiHypotheses": [
+        "Hypothesis: Filtering out XAUTUSD BUY in Asian Session: 32 trades, 15.6% WR, $-1170 could recover drawdown; validate in replay/paper before changing live rules.",
+        "Hypothesis: Realized R (-0.99R) trails Planned R (15.2R), suggesting premature manual profit exits."
+      ],
+      "CalibratedAtUtc": "2026-12-08T15:27:18.4367288Z"
+    },
+    "LearnedStrengths": [],
+    "LearnedWeaknesses": [
+      "Only 63.7% of trades have recorded Stop Losses.",
+      "Revenge trading detected: 92 rapid re-entries within 10m of a loss.",
+      "Overtrading detected on 17 high-frequency session day(s).",
+      "Negative expectancy during New York Session ($-183.69 across 103 trades)."
+    ],
+    "FeedbackHighlights": [],
+    "SummaryNarrative": "Calibrated on 278 closed trades (29.5% WR, PF 0.74, Net $-1950.26). Strongest edge: Discretionary / Untagged in London Session on XAUTUSD. Top leak to eliminate: NO_STOP_LOSS (101 occurrences).",
+    "ProfileUpdatedAtUtc": "2026-12-08T15:27:18.4322024Z"
+  },
+  "StrategyVersionSummaries": [
+    "Fair Value Gap & Liquidity Sweep (15m / 5m, Target R: 2.50R, Versions: 1)",
+    "Volume Profile & POC Retest (1h / 15m, Target R: 2.00R, Versions: 1)",
+    "London Open Breakout (15m / 5m, Target R: 3.00R, Versions: 1)",
+    "Institutional Liquidity Strategy (M15, Target R: 2.00R, Versions: 2)"
+  ],
+  "FeedbackAndMistakes": [],
+  "RecentSetupAnalyses": [
+    {
+      "AnalysisId": "c8a7293032f34206",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BULLISH",
+      "MarketStructure": "Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (38.7%).",
+      "ChronologicalNarrative": "HTF (H4) bullish structure → bearish liquidity swept @ 3752.91 → bullish FVG (3770.09-3777.15) → bearish liquidity swept @ 3785.73 → bullish OB (3761.1-3783.47) → bullish displacement candle → price in DISCOUNT (TRENDING_BEAR) — wait for aligned confirmation",
+      "LiquidityConditions": "Recent Bearish sweep @ 3785.73 | BSL pool @ 3795.35 | SSL pool @ 3761.1",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "BUY",
+      "EntryZone": "3761.1 – 3783.47",
+      "EntryZoneLow": 3761.1,
+      "EntryZoneHigh": 3783.47,
+      "SuggestedEntry": 3772.285,
+      "StopLossZone": "3739.347 (Risk span 32.938)",
+      "SuggestedStopLoss": 3739.3470,
+      "TargetZones": [
+        3821.6920,
+        3854.6300,
+        3887.5680
+      ],
+      "PlannedRiskReward": 2.5,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 50% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 50,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 278,
+        "WinRate": 29.50,
+        "AveragePlannedRR": 15.20,
+        "AverageRealizedRR": -0.56,
+        "PlannedVsRealizedDeltaRR": -15.76,
+        "Expectancy": -7.02,
+        "NetProfit": -1950.26,
+        "ProfitFactor": 0.74,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 0,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 103,
+            "Wins": 34,
+            "WinRate": 33.01,
+            "NetProfit": -183.69,
+            "Expectancy": -1.78
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 97,
+            "Wins": 34,
+            "WinRate": 35.05,
+            "NetProfit": -38.06,
+            "Expectancy": -0.39
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 209,
+            "Wins": 45,
+            "WinRate": 21.53,
+            "NetProfit": -3206.50,
+            "Expectancy": -15.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 170,
+            "Wins": 51,
+            "WinRate": 30.0,
+            "NetProfit": -396.30,
+            "Expectancy": -2.33
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SimilarCasesCount": 0,
+        "WinsCount": 0,
+        "LossesCount": 0,
+        "HistoricalWinRate": 0.0,
+        "AverageRealizedR": 0.0,
+        "Expectancy": 0.0,
+        "WorstLosingStreak": 0,
+        "SampleSufficiencyLabel": "INSUFFICIENT_SAMPLE",
+        "IsStatisticallySignificant": false,
+        "ConfidenceLimitations": "Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "SimilarCases": [],
+        "ComputedAtUtc": "2026-12-08T15:28:15.248587Z"
+      },
+      "UnifiedDecision": {
+        "FinalDecision": "WAIT",
+        "GateReason": "Held in WAIT: 1 confirmation(s) pending.",
+        "SupportsSetup": [
+          "Trading Session Validated",
+          "Volatility Verified (ATR: 16.78)",
+          "Price is in Discount Zone (< 50% Dealing Range)",
+          "Confirmed Liquidity Sweep (Extreme Low False Breakout (SSL Sweep) at 3753.19)",
+          "Active Bullish Order Block (3761.1 - 3783.47)",
+          "Structural Shift (BOS Bullish at 3793.7)",
+          "Unmitigated Bullish FVG (3739.58 - 3758.84, CE: 3749.21)",
+          "Risk-to-Reward Validated: 1:2.5 (Risk: 25.17, Reward: 62.92)",
+          "1 recent CHoCH structural shift event(s) detected.",
+          "2 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3785.73.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "ContradictsSetup": [],
+        "MissingConfirmations": [
+          "Clear directional break of structure (BOS/CHoCH)"
+        ],
+        "InvalidationTriggers": [
+          "H1 candle close below Stop Loss 3739.347 invalidates bullish thesis.",
+          "Full body close beyond BULLISH Order Block (3761.1-3783.47)."
+        ],
+        "HistoricalEvidenceSummary": "0 similar case(s) | WR 0% | Expectancy $0 | Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "RiskWarnings": [
+          "HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH)."
+        ],
+        "DataTimestamps": {
+          "DataSource": "ClientChartSeries",
+          "FreshnessGrade": "LIVE",
+          "LtfLastCandleUtc": "2026-12-08 15:00:00Z",
+          "HtfLastCandleUtc": "2026-12-08 15:00:00Z",
+          "BrainProfileUtc": "2026-12-08 15:28:15Z",
+          "AnalysisGeneratedUtc": "2026-12-08 15:28:15Z"
+        }
+      },
+      "RiskWarnings": [
+        "HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH)."
+      ],
+      "MissingConfirmations": [
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [
+        "Trading Session Validated",
+        "Volatility Verified (ATR: 16.78)",
+        "Price is in Discount Zone (< 50% Dealing Range)",
+        "Confirmed Liquidity Sweep (Extreme Low False Breakout (SSL Sweep) at 3753.19)",
+        "Active Bullish Order Block (3761.1 - 3783.47)",
+        "Structural Shift (BOS Bullish at 3793.7)",
+        "Unmitigated Bullish FVG (3739.58 - 3758.84, CE: 3749.21)",
+        "Risk-to-Reward Validated: 1:2.5 (Risk: 25.17, Reward: 62.92)"
+      ],
+      "FinalVerdict": "Wait",
+      "Confidence": 64,
+      "Explanation": "For instrument XAUUSD on the H1 timeframe, the FinalVerdict is Wait with a 64% confidence. The IndependentMarketBias is NEUTRAL while the HigherTimeframeBias is BULLISH, resulting in PARTIAL BrainVsMarketAlignment. The PlannedRiskReward is 2.5. Missing confirmations include Clear directional break of structure (BOS/CHoCH). Risk warnings highlight that HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH).",
+      "SupportingEvidence": [
+        "1 recent CHoCH structural shift event(s) detected.",
+        "2 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3785.73.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 29.5% WR and $-7.02/trade expectancy across 278 trades.",
+        "Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "Confirmed: Trading Session Validated",
+        "Confirmed: Volatility Verified (ATR: 16.78)",
+        "Confirmed: Price is in Discount Zone (< 50% Dealing Range)",
+        "Confirmed: Confirmed Liquidity Sweep (Extreme Low False Breakout (SSL Sweep) at 3753.19)",
+        "Confirmed: Active Bullish Order Block (3761.1 - 3783.47)",
+        "Confirmed: Structural Shift (BOS Bullish at 3793.7)",
+        "Confirmed: Unmitigated Bullish FVG (3739.58 - 3758.84, CE: 3749.21)",
+        "Confirmed: Risk-to-Reward Validated: 1:2.5 (Risk: 25.17, Reward: 62.92)"
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": 3739.3470,
+      "DataSource": "ClientChartSeries",
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 1694,
+      "DataFreshnessGrade": "LIVE",
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "BUY",
+        "EntryPrice": 3772.285,
+        "StopLoss": 3739.3470,
+        "TakeProfit": 3854.6300,
+        "StopLossDistance": 32.9380,
+        "TakeProfitDistance": 82.3450,
+        "PlannedRiskReward": 2.5,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.03,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 4,
+        "RecentConsecutiveLosses": 0,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.7% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3774.36,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 169,
+        "HtfBarsAnalyzed": 198,
+        "LatestLtfTimestampUtc": 1796742000,
+        "LatestHtfTimestampUtc": 1796742000,
+        "HigherTimeframeBias": "BULLISH",
+        "LowerTimeframeBias": "BEARISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (38.7%).",
+        "ChronologicalNarrative": "HTF (H4) bullish structure → bearish liquidity swept @ 3752.91 → bullish FVG (3770.09-3777.15) → bearish liquidity swept @ 3785.73 → bullish OB (3761.1-3783.47) → bullish displacement candle → price in DISCOUNT (TRENDING_BEAR) — wait for aligned confirmation",
+        "MarketNarrativeSteps": [
+          {
+            "StepOrder": 1,
+            "Timeframe": "H4",
+            "EventType": "HTF_BIAS",
+            "PriceLevel": 3774.36,
+            "EventTimestampUtc": 1796742000,
+            "IsoTimestampUtc": "2026-12-08 15:00:00Z",
+            "Description": "HTF (H4) bullish structure"
+          },
+          {
+            "StepOrder": 2,
+            "Timeframe": "H1",
+            "EventType": "LIQUIDITYSWEEP",
+            "PriceLevel": 3752.91,
+            "EventTimestampUtc": 1796702400,
+            "IsoTimestampUtc": "2026-12-08 04:00:00Z",
+            "Description": "bearish liquidity swept @ 3752.91"
+          },
+          {
+            "StepOrder": 3,
+            "Timeframe": "H1",
+            "EventType": "FAIRVALUEGAP",
+            "PriceLevel": 3773.62,
+            "EventTimestampUtc": 1796716800,
+            "IsoTimestampUtc": "2026-12-08 08:00:00Z",
+            "Description": "bullish FVG (3770.09-3777.15)"
+          },
+          {
+            "StepOrder": 4,
+            "Timeframe": "H1",
+            "EventType": "LIQUIDITYSWEEP",
+            "PriceLevel": 3785.73,
+            "EventTimestampUtc": 1796724000,
+            "IsoTimestampUtc": "2026-12-08 10:00:00Z",
+            "Description": "bearish liquidity swept @ 3785.73"
+          },
+          {
+            "StepOrder": 5,
+            "Timeframe": "H1",
+            "EventType": "ORDERBLOCK",
+            "PriceLevel": 3772.285,
+            "EventTimestampUtc": 1796731200,
+            "IsoTimestampUtc": "2026-12-08 12:00:00Z",
+            "Description": "bullish OB (3761.1-3783.47)"
+          },
+          {
+            "StepOrder": 6,
+            "Timeframe": "H1",
+            "EventType": "DISPLACEMENT",
+            "PriceLevel": 3789.89,
+            "EventTimestampUtc": 1796731200,
+            "IsoTimestampUtc": "2026-12-08 12:00:00Z",
+            "Description": "bullish displacement candle"
+          },
+          {
+            "StepOrder": 7,
+            "Timeframe": "H1",
+            "EventType": "CURRENT_STATE",
+            "PriceLevel": 3774.36,
+            "EventTimestampUtc": 1796742000,
+            "IsoTimestampUtc": null,
+            "Description": "price in DISCOUNT (TRENDING_BEAR) — wait for aligned confirmation"
+          }
+        ],
+        "MarketRegime": "TRENDING_BEAR",
+        "DealingRangeZone": "DISCOUNT",
+        "DealingRangePercent": 38.72,
+        "DealingRangeHigh": 3795.35,
+        "DealingRangeLow": 3761.1,
+        "LiquidityCondition": "Recent Bearish sweep @ 3785.73 | BSL pool @ 3795.35 | SSL pool @ 3761.1",
+        "ActiveTradingSession": "NYAM",
+        "Atr14": 16.733102123111614133288975435,
+        "Ema20": 3774.8780454480236675930624324,
+        "Ema50": 3774.4481370013176885669364184,
+        "Rsi14": 49.662550674568237167065363041,
+        "AvgVolumeRatio": 1.0,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 73,
+        "FromSnapshotCache": false,
+        "DataSource": "ClientChartSeries",
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 1694,
+        "DataFreshnessGrade": "LIVE",
+        "SetupClassification": "WAIT",
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [
+          "Liquidity sweep @ 3785.73.",
+          "Bearish CHOCH @ 3753.19.",
+          "3 FVG zone(s) mapped.",
+          "3 active Order Block(s) mapped."
+        ],
+        "MissingConfirmations": [
+          "HTF (H4: BULLISH) conflicts with LTF (BEARISH).",
+          "No directional structure edge (Consolidation / Neutral bias)."
+        ],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.19,
+            "PriceLow": 3747.7,
+            "Midpoint": 3750.445,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3752.19) broke previous confirmed low (3753.19) at bar 157 (1796702400). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3817.23,
+            "PriceLow": 3793.7,
+            "Midpoint": 3805.465,
+            "EventTimestampUtc": 1796637600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3809.94) broke previous confirmed high (3793.7) at bar 139 (1796637600). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3793.7,
+            "PriceLow": 3793.34,
+            "Midpoint": 3793.52,
+            "EventTimestampUtc": 1796616000,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3793.62) broke previous confirmed high (3793.34) at bar 133 (1796616000). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3795.35,
+            "PriceLow": 3785.73,
+            "Midpoint": 3790.54,
+            "EventTimestampUtc": 1796724000,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3785.73) with High of 3795.35, but closed back inside (3778.67) at bar 163 (1796724000). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3764.15,
+            "PriceLow": 3752.91,
+            "Midpoint": 3758.53,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3752.91) with High of 3764.15, but closed back inside (3752.19) at bar 157 (1796702400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3758.84,
+            "PriceLow": 3739.58,
+            "Midpoint": 3749.21,
+            "EventTimestampUtc": 1796443200,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 19.2600 between bar 83 High (3739.58) and bar 85 Low (3758.84) confirmed at bar 85. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3704.53,
+            "PriceLow": 3658.45,
+            "Midpoint": 3681.49,
+            "EventTimestampUtc": 1796432400,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 46.0800 between bar 80 High (3658.45) and bar 82 Low (3704.53) confirmed at bar 82. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3621.22,
+            "PriceLow": 3613.89,
+            "Midpoint": 3617.555,
+            "EventTimestampUtc": 1796241600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.3300 between bar 27 High (3613.89) and bar 29 Low (3621.22) confirmed at bar 29. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3783.47,
+            "PriceLow": 3761.1,
+            "Midpoint": 3772.285,
+            "EventTimestampUtc": 1796731200,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3761.1 - 3783.47) at bar 164 preceding volatility expansion at bar 165 (1796731200). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3817.23,
+            "PriceLow": 3783.39,
+            "Midpoint": 3800.31,
+            "EventTimestampUtc": 1796644800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3783.39 - 3817.23) at bar 139 preceding volatility expansion at bar 141 (1796644800). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3739.58,
+            "PriceLow": 3712.5,
+            "Midpoint": 3726.04,
+            "EventTimestampUtc": 1796439600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3712.5 - 3739.58) at bar 83 preceding volatility expansion at bar 84 (1796439600). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3761.1,
+            "PriceLow": 3761.1,
+            "Midpoint": 3761.1,
+            "EventTimestampUtc": 1796738400,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3761.1 from confirmed fractal swing at bar 164."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3795.35,
+            "PriceLow": 3795.35,
+            "Midpoint": 3795.35,
+            "EventTimestampUtc": 1796734800,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3795.35 from confirmed fractal swing at bar 163."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3747.7,
+            "PriceLow": 3747.7,
+            "Midpoint": 3747.7,
+            "EventTimestampUtc": 1796713200,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3747.7 from confirmed fractal swing at bar 157."
+          }
+        ],
+        "Evidence": [
+          "1 recent CHoCH structural shift event(s) detected.",
+          "2 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3785.73.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T15:28:14.8675157Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T15:28:15.117302Z"
+    },
+    {
+      "AnalysisId": "e29f33df53e34d8c",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BULLISH",
+      "MarketStructure": "Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (45.5%).",
+      "ChronologicalNarrative": "HTF (H4) bullish structure → bearish OB (3751.36-3785.73) → bearish displacement candle → bearish OB (3751.36-3785.73) → bearish CHOCH @ 3753.19 → bearish liquidity swept @ 3752.91 → price in DISCOUNT (TRENDING_BEAR) — wait for aligned confirmation",
+      "LiquidityConditions": "Recent Bearish sweep @ 3752.91 | BSL pool @ 3785.73",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "WAIT",
+      "EntryZone": "3764.0395 – 3771.9405",
+      "EntryZoneLow": 3764.0395,
+      "EntryZoneHigh": 3771.9405,
+      "SuggestedEntry": 3767.99,
+      "StopLossZone": "3743.4967 (Risk span 24.4933)",
+      "SuggestedStopLoss": 3743.4967,
+      "TargetZones": [
+        3804.7300,
+        3829.2232,
+        3853.7166
+      ],
+      "PlannedRiskReward": 2.50,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 30% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 30,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SimilarCasesCount": 0,
+        "WinsCount": 0,
+        "LossesCount": 0,
+        "HistoricalWinRate": 0.0,
+        "AverageRealizedR": 0.0,
+        "Expectancy": 0.0,
+        "WorstLosingStreak": 0,
+        "SampleSufficiencyLabel": "INSUFFICIENT_SAMPLE",
+        "IsStatisticallySignificant": false,
+        "ConfidenceLimitations": "Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "SimilarCases": [],
+        "ComputedAtUtc": "2026-12-08T06:45:35.9503223Z"
+      },
+      "UnifiedDecision": {
+        "FinalDecision": "WAIT",
+        "GateReason": "Held in WAIT: 2 confirmation(s) pending.",
+        "SupportsSetup": [
+          "1 recent CHoCH structural shift event(s) detected.",
+          "2 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3752.91.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "ContradictsSetup": [],
+        "MissingConfirmations": [
+          "Active Trading Session",
+          "Clear directional break of structure (BOS/CHoCH)"
+        ],
+        "InvalidationTriggers": [
+          "H1 candle close below Stop Loss 3743.4967 invalidates bullish thesis."
+        ],
+        "HistoricalEvidenceSummary": "0 similar case(s) | WR 0% | Expectancy $0 | Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "RiskWarnings": [
+          "HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH)."
+        ],
+        "DataTimestamps": {
+          "DataSource": "ClientChartSeries",
+          "FreshnessGrade": "LIVE",
+          "LtfLastCandleUtc": "2026-12-08 06:00:00Z",
+          "HtfLastCandleUtc": "2026-12-08 03:00:00Z",
+          "BrainProfileUtc": "2026-12-08 06:45:35Z",
+          "AnalysisGeneratedUtc": "2026-12-08 06:45:35Z"
+        }
+      },
+      "RiskWarnings": [
+        "HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH)."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session",
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [],
+      "FinalVerdict": "Wait",
+      "Confidence": 60,
+      "Explanation": "The current instrument is XAUUSD on the H1 timeframe. The Final Verdict is Wait with a 60 confidence score. The Independent Market Bias is NEUTRAL while the Higher Timeframe Bias is BULLISH. Brain Vs Market Alignment shows PARTIAL alignment and the Planned Risk Reward is 2.50. The missing confirmations include Active Trading Session and Clear directional break of structure (BOS/CHoCH). Risk warnings note that HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH).",
+      "SupportingEvidence": [
+        "1 recent CHoCH structural shift event(s) detected.",
+        "2 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3752.91.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades.",
+        "Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration."
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": 3743.4967,
+      "DataSource": "ClientChartSeries",
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 2735,
+      "DataFreshnessGrade": "LIVE",
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "WAIT",
+        "EntryPrice": 3767.99,
+        "StopLoss": 3743.4967,
+        "TakeProfit": 3829.2232,
+        "StopLossDistance": 24.4933,
+        "TakeProfitDistance": 61.2332,
+        "PlannedRiskReward": 2.50,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.04,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3767.99,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 169,
+        "HtfBarsAnalyzed": 197,
+        "LatestLtfTimestampUtc": 1796709600,
+        "LatestHtfTimestampUtc": 1796698800,
+        "HigherTimeframeBias": "BULLISH",
+        "LowerTimeframeBias": "BEARISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (45.5%).",
+        "ChronologicalNarrative": "HTF (H4) bullish structure → bearish OB (3751.36-3785.73) → bearish displacement candle → bearish OB (3751.36-3785.73) → bearish CHOCH @ 3753.19 → bearish liquidity swept @ 3752.91 → price in DISCOUNT (TRENDING_BEAR) — wait for aligned confirmation",
+        "MarketNarrativeSteps": [
+          {
+            "StepOrder": 1,
+            "Timeframe": "H4",
+            "EventType": "HTF_BIAS",
+            "PriceLevel": 3767.99,
+            "EventTimestampUtc": 1796698800,
+            "IsoTimestampUtc": "2026-12-08 03:00:00Z",
+            "Description": "HTF (H4) bullish structure"
+          },
+          {
+            "StepOrder": 2,
+            "Timeframe": "H1",
+            "EventType": "ORDERBLOCK",
+            "PriceLevel": 3768.545,
+            "EventTimestampUtc": 1796695200,
+            "IsoTimestampUtc": "2026-12-08 02:00:00Z",
+            "Description": "bearish OB (3751.36-3785.73)"
+          },
+          {
+            "StepOrder": 3,
+            "Timeframe": "H1",
+            "EventType": "DISPLACEMENT",
+            "PriceLevel": 3757.45,
+            "EventTimestampUtc": 1796695200,
+            "IsoTimestampUtc": "2026-12-08 02:00:00Z",
+            "Description": "bearish displacement candle"
+          },
+          {
+            "StepOrder": 4,
+            "Timeframe": "H1",
+            "EventType": "ORDERBLOCK",
+            "PriceLevel": 3768.545,
+            "EventTimestampUtc": 1796702400,
+            "IsoTimestampUtc": "2026-12-08 04:00:00Z",
+            "Description": "bearish OB (3751.36-3785.73)"
+          },
+          {
+            "StepOrder": 5,
+            "Timeframe": "H1",
+            "EventType": "CHOCH",
+            "PriceLevel": 3753.19,
+            "EventTimestampUtc": 1796702400,
+            "IsoTimestampUtc": "2026-12-08 04:00:00Z",
+            "Description": "bearish CHOCH @ 3753.19"
+          },
+          {
+            "StepOrder": 6,
+            "Timeframe": "H1",
+            "EventType": "LIQUIDITYSWEEP",
+            "PriceLevel": 3752.91,
+            "EventTimestampUtc": 1796702400,
+            "IsoTimestampUtc": "2026-12-08 04:00:00Z",
+            "Description": "bearish liquidity swept @ 3752.91"
+          },
+          {
+            "StepOrder": 7,
+            "Timeframe": "H1",
+            "EventType": "CURRENT_STATE",
+            "PriceLevel": 3767.99,
+            "EventTimestampUtc": 1796709600,
+            "IsoTimestampUtc": null,
+            "Description": "price in DISCOUNT (TRENDING_BEAR) — wait for aligned confirmation"
+          }
+        ],
+        "MarketRegime": "TRENDING_BEAR",
+        "DealingRangeZone": "DISCOUNT",
+        "DealingRangePercent": 45.48,
+        "DealingRangeHigh": 3785.73,
+        "DealingRangeLow": 3753.19,
+        "LiquidityCondition": "Recent Bearish sweep @ 3752.91 | BSL pool @ 3785.73",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 15.802165861313051724779322523,
+        "Ema20": 3768.7727424554901853356593036,
+        "Ema50": 3772.4656730844930281273991156,
+        "Rsi14": 48.533039563440010664798789012,
+        "AvgVolumeRatio": 1.0,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 73,
+        "FromSnapshotCache": false,
+        "DataSource": "ClientChartSeries",
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 2735,
+        "DataFreshnessGrade": "LIVE",
+        "SetupClassification": "WAIT",
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [
+          "Liquidity sweep @ 3752.91.",
+          "Bearish CHOCH @ 3753.19.",
+          "3 FVG zone(s) mapped.",
+          "3 active Order Block(s) mapped."
+        ],
+        "MissingConfirmations": [
+          "HTF (H4: BULLISH) conflicts with LTF (BEARISH).",
+          "No directional structure edge (Consolidation / Neutral bias)."
+        ],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.19,
+            "PriceLow": 3747.7,
+            "Midpoint": 3750.445,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3752.19) broke previous confirmed low (3753.19) at bar 166 (1796702400). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3817.23,
+            "PriceLow": 3793.7,
+            "Midpoint": 3805.465,
+            "EventTimestampUtc": 1796637600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3809.94) broke previous confirmed high (3793.7) at bar 148 (1796637600). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3793.7,
+            "PriceLow": 3793.34,
+            "Midpoint": 3793.52,
+            "EventTimestampUtc": 1796616000,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3793.62) broke previous confirmed high (3793.34) at bar 142 (1796616000). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3764.15,
+            "PriceLow": 3752.91,
+            "Midpoint": 3758.53,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3752.91) with High of 3764.15, but closed back inside (3752.19) at bar 166 (1796702400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3753.19,
+            "PriceLow": 3751.5,
+            "Midpoint": 3752.345,
+            "EventTimestampUtc": 1796688000,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing low (3753.19) with Low of 3751.5, but closed back inside (3758.82) at bar 162 (1796688000). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3758.84,
+            "PriceLow": 3739.58,
+            "Midpoint": 3749.21,
+            "EventTimestampUtc": 1796443200,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 19.2600 between bar 92 High (3739.58) and bar 94 Low (3758.84) confirmed at bar 94. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3704.53,
+            "PriceLow": 3658.45,
+            "Midpoint": 3681.49,
+            "EventTimestampUtc": 1796432400,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 46.0800 between bar 89 High (3658.45) and bar 91 Low (3704.53) confirmed at bar 91. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3621.22,
+            "PriceLow": 3613.89,
+            "Midpoint": 3617.555,
+            "EventTimestampUtc": 1796241600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.3300 between bar 36 High (3613.89) and bar 38 Low (3621.22) confirmed at bar 38. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3751.36,
+            "Midpoint": 3768.545,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3751.36 - 3785.73) at bar 163 preceding volatility expansion at bar 166 (1796702400). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3751.36,
+            "Midpoint": 3768.545,
+            "EventTimestampUtc": 1796695200,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3751.36 - 3785.73) at bar 163 preceding volatility expansion at bar 164 (1796695200). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3817.23,
+            "PriceLow": 3783.39,
+            "Midpoint": 3800.31,
+            "EventTimestampUtc": 1796644800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3783.39 - 3817.23) at bar 148 preceding volatility expansion at bar 150 (1796644800). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3785.73,
+            "Midpoint": 3785.73,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3785.73 from confirmed fractal swing at bar 163."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3798.95,
+            "PriceLow": 3798.95,
+            "Midpoint": 3798.95,
+            "EventTimestampUtc": 1796680800,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3798.95 from confirmed fractal swing at bar 157."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3823.65,
+            "PriceLow": 3823.65,
+            "Midpoint": 3823.65,
+            "EventTimestampUtc": 1796652000,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3823.65 from confirmed fractal swing at bar 149."
+          }
+        ],
+        "Evidence": [
+          "1 recent CHoCH structural shift event(s) detected.",
+          "2 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3752.91.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:45:35.5890702Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:45:35.9008277Z"
+    },
+    {
+      "AnalysisId": "1cc9bbf6d81c4471",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "M15",
+      "HigherTimeframe": "H1",
+      "HigherTimeframeBias": "BEARISH",
+      "MarketStructure": "Bullish CHOCH @ 3764.15; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (99.1%).",
+      "ChronologicalNarrative": "HTF (H1) bearish structure → bullish OB (3749.95-3754.74) → bullish FVG (3754.42-3759.97) → bullish CHOCH @ 3764.15 → bearish liquidity swept @ 3764.15 → bearish liquidity swept @ 3768.18 → price in PREMIUM (TRENDING_BULL) — wait for aligned confirmation",
+      "LiquidityConditions": "Recent Bearish sweep @ 3768.18 | BSL pool @ 3785.73 | SSL pool @ 3747.7",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "BUY",
+      "EntryZone": "3749.95 – 3754.74",
+      "EntryZoneLow": 3749.95,
+      "EntryZoneHigh": 3754.74,
+      "SuggestedEntry": 3752.345,
+      "StopLossZone": "3739.5825 (Risk span 12.7625)",
+      "SuggestedStopLoss": 3739.5825,
+      "TargetZones": [
+        3771.4888,
+        3784.2512,
+        3797.0138
+      ],
+      "PlannedRiskReward": 2.50,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 30% compatible (CONFLICTING). Personal/proposed direction conflicts with Independent HTF/LTF structure.",
+      "PersonalCompatibilityScore": 30,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "CONFLICTING",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SimilarCasesCount": 0,
+        "WinsCount": 0,
+        "LossesCount": 0,
+        "HistoricalWinRate": 0.0,
+        "AverageRealizedR": 0.0,
+        "Expectancy": 0.0,
+        "WorstLosingStreak": 0,
+        "SampleSufficiencyLabel": "INSUFFICIENT_SAMPLE",
+        "IsStatisticallySignificant": false,
+        "ConfidenceLimitations": "Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "SimilarCases": [],
+        "ComputedAtUtc": "2026-12-08T06:40:29.0559891Z"
+      },
+      "UnifiedDecision": {
+        "FinalDecision": "WAIT",
+        "GateReason": "Held in WAIT due to conflict between BUY direction and NEUTRAL market structure.",
+        "SupportsSetup": [
+          "3 recent CHoCH structural shift event(s) detected.",
+          "Liquidity sweep detected at 3768.18.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "ContradictsSetup": [
+          "Direction (BUY) contradicts market bias (NEUTRAL).",
+          "HTF (H1: BEARISH) opposes BUY.",
+          "Price extended inside PREMIUM (99.1%) against optimal institutional entry."
+        ],
+        "MissingConfirmations": [
+          "Active Trading Session",
+          "Clear directional break of structure (BOS/CHoCH)"
+        ],
+        "InvalidationTriggers": [
+          "M15 candle close below Stop Loss 3739.5825 invalidates bullish thesis.",
+          "Full body close beyond BULLISH Order Block (3749.95-3754.74)."
+        ],
+        "HistoricalEvidenceSummary": "0 similar case(s) | WR 0% | Expectancy $0 | Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration.",
+        "RiskWarnings": [
+          "HTF (H1: BEARISH) conflicts with LTF (M15: BULLISH)."
+        ],
+        "DataTimestamps": {
+          "LtfLastCandleUtc": "2026-12-08 06:45:00Z",
+          "HtfLastCandleUtc": "2026-12-08 06:00:00Z",
+          "BrainProfileUtc": "2026-12-08 06:40:28Z",
+          "AnalysisGeneratedUtc": "2026-12-08 06:40:29Z"
+        }
+      },
+      "RiskWarnings": [
+        "HTF (H1: BEARISH) conflicts with LTF (M15: BULLISH)."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session",
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [],
+      "FinalVerdict": "Wait",
+      "Confidence": 45,
+      "Explanation": "For instrument XAUUSD on timeframe M15, the final verdict is Wait with a confidence of 45. The independent market bias is NEUTRAL and the higher timeframe bias is BEARISH, resulting in conflicting brain versus market alignment. The planned risk-to-reward ratio is 2.50. Missing confirmations include Active Trading Session and Clear directional break of structure (BOS/CHoCH). Risk warnings note that HTF (H1: BEARISH) conflicts with LTF (M15: BULLISH).",
+      "SupportingEvidence": [
+        "3 recent CHoCH structural shift event(s) detected.",
+        "Liquidity sweep detected at 3768.18.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades.",
+        "Zero matching historical setups found (n=0). Do not rely on historical statistics for this configuration."
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": null,
+      "DataSource": null,
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 0,
+      "DataFreshnessGrade": null,
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "BUY",
+        "EntryPrice": 3752.345,
+        "StopLoss": 3739.5825,
+        "TakeProfit": 3784.2512,
+        "StopLossDistance": 12.7625,
+        "TakeProfitDistance": 31.9062,
+        "PlannedRiskReward": 2.50,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.08,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "M15",
+        "HigherTimeframe": "H1",
+        "CurrentPrice": 3767.99,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 207,
+        "HtfBarsAnalyzed": 189,
+        "LatestLtfTimestampUtc": 1796712300,
+        "LatestHtfTimestampUtc": 1796709600,
+        "HigherTimeframeBias": "BEARISH",
+        "LowerTimeframeBias": "BULLISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bullish CHOCH @ 3764.15; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (99.1%).",
+        "ChronologicalNarrative": "HTF (H1) bearish structure → bullish OB (3749.95-3754.74) → bullish FVG (3754.42-3759.97) → bullish CHOCH @ 3764.15 → bearish liquidity swept @ 3764.15 → bearish liquidity swept @ 3768.18 → price in PREMIUM (TRENDING_BULL) — wait for aligned confirmation",
+        "MarketNarrativeSteps": [
+          {
+            "StepOrder": 1,
+            "Timeframe": "H1",
+            "EventType": "HTF_BIAS",
+            "PriceLevel": 3767.99,
+            "EventTimestampUtc": 1796709600,
+            "IsoTimestampUtc": "2026-12-08 06:00:00Z",
+            "Description": "HTF (H1) bearish structure"
+          },
+          {
+            "StepOrder": 2,
+            "Timeframe": "M15",
+            "EventType": "ORDERBLOCK",
+            "PriceLevel": 3752.345,
+            "EventTimestampUtc": 1796707800,
+            "IsoTimestampUtc": "2026-12-08 05:30:00Z",
+            "Description": "bullish OB (3749.95-3754.74)"
+          },
+          {
+            "StepOrder": 3,
+            "Timeframe": "M15",
+            "EventType": "FAIRVALUEGAP",
+            "PriceLevel": 3757.195,
+            "EventTimestampUtc": 1796707800,
+            "IsoTimestampUtc": "2026-12-08 05:30:00Z",
+            "Description": "bullish FVG (3754.42-3759.97)"
+          },
+          {
+            "StepOrder": 4,
+            "Timeframe": "M15",
+            "EventType": "CHOCH",
+            "PriceLevel": 3764.15,
+            "EventTimestampUtc": 1796707800,
+            "IsoTimestampUtc": "2026-12-08 05:30:00Z",
+            "Description": "bullish CHOCH @ 3764.15"
+          },
+          {
+            "StepOrder": 5,
+            "Timeframe": "M15",
+            "EventType": "LIQUIDITYSWEEP",
+            "PriceLevel": 3764.15,
+            "EventTimestampUtc": 1796708700,
+            "IsoTimestampUtc": "2026-12-08 05:45:00Z",
+            "Description": "bearish liquidity swept @ 3764.15"
+          },
+          {
+            "StepOrder": 6,
+            "Timeframe": "M15",
+            "EventType": "LIQUIDITYSWEEP",
+            "PriceLevel": 3768.18,
+            "EventTimestampUtc": 1796712300,
+            "IsoTimestampUtc": "2026-12-08 06:45:00Z",
+            "Description": "bearish liquidity swept @ 3768.18"
+          },
+          {
+            "StepOrder": 7,
+            "Timeframe": "M15",
+            "EventType": "CURRENT_STATE",
+            "PriceLevel": 3767.99,
+            "EventTimestampUtc": 1796712300,
+            "IsoTimestampUtc": null,
+            "Description": "price in PREMIUM (TRENDING_BULL) — wait for aligned confirmation"
+          }
+        ],
+        "MarketRegime": "TRENDING_BULL",
+        "DealingRangeZone": "PREMIUM",
+        "DealingRangePercent": 99.07,
+        "DealingRangeHigh": 3768.18,
+        "DealingRangeLow": 3747.70,
+        "LiquidityCondition": "Recent Bearish sweep @ 3768.18 | BSL pool @ 3785.73 | SSL pool @ 3747.7",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 7.974974021143342682660347645,
+        "Ema20": 3762.7856359086899023351155821,
+        "Ema50": 3766.3067489635126688893496747,
+        "Rsi14": 54.047340519917195442200088259,
+        "AvgVolumeRatio": 1.0,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 65,
+        "FromSnapshotCache": true,
+        "DataSource": null,
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 0,
+        "DataFreshnessGrade": null,
+        "SetupClassification": null,
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [],
+        "MissingConfirmations": [],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BULLISH",
+            "PriceHigh": 3768.18,
+            "PriceLow": 3764.15,
+            "Midpoint": 3766.165,
+            "EventTimestampUtc": 1796707800,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3767.96) broke previous confirmed high (3764.15) at bar 201 (1796707800). Retail nomenclature: Bullish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3754.54,
+            "PriceLow": 3749.84,
+            "Midpoint": 3752.19,
+            "EventTimestampUtc": 1796703300,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3750.90) broke previous confirmed low (3754.54) at bar 196 (1796703300). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BULLISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3774.29,
+            "Midpoint": 3780.01,
+            "EventTimestampUtc": 1796694300,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3785.29) broke previous confirmed high (3774.29) at bar 186 (1796694300). Retail nomenclature: Bullish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3770.09,
+            "PriceLow": 3768.18,
+            "Midpoint": 3769.135,
+            "EventTimestampUtc": 1796712300,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3768.18) with High of 3770.09, but closed back inside (3767.99) at bar 206 (1796712300). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3767.52,
+            "PriceLow": 3764.15,
+            "Midpoint": 3765.835,
+            "EventTimestampUtc": 1796708700,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3764.15) with High of 3767.52, but closed back inside (3759.29) at bar 202 (1796708700). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3759.97,
+            "PriceLow": 3754.42,
+            "Midpoint": 3757.195,
+            "EventTimestampUtc": 1796707800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 5.5500 between bar 199 High (3754.42) and bar 201 Low (3759.97) confirmed at bar 201. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3770.17,
+            "PriceLow": 3764.92,
+            "Midpoint": 3767.545,
+            "EventTimestampUtc": 1796697900,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 5.2500 between bar 188 Low (3770.17) and bar 190 High (3764.92) confirmed at bar 190. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3787.59,
+            "PriceLow": 3783.89,
+            "Midpoint": 3785.74,
+            "EventTimestampUtc": 1796676300,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 3.7000 between bar 164 Low (3787.59) and bar 166 High (3783.89) confirmed at bar 166. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3754.74,
+            "PriceLow": 3749.95,
+            "Midpoint": 3752.345,
+            "EventTimestampUtc": 1796707800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3749.95 - 3754.74) at bar 198 preceding volatility expansion at bar 201 (1796707800). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3796.22,
+            "PriceLow": 3787.59,
+            "Midpoint": 3791.905,
+            "EventTimestampUtc": 1796676300,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3787.59 - 3796.22) at bar 164 preceding volatility expansion at bar 166 (1796676300). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3796.22,
+            "PriceLow": 3787.59,
+            "Midpoint": 3791.905,
+            "EventTimestampUtc": 1796675400,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3787.59 - 3796.22) at bar 164 preceding volatility expansion at bar 165 (1796675400). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3747.70,
+            "PriceLow": 3747.70,
+            "Midpoint": 3747.70,
+            "EventTimestampUtc": 1796706900,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3747.70 from confirmed fractal swing at bar 197."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3785.73,
+            "Midpoint": 3785.73,
+            "EventTimestampUtc": 1796697000,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3785.73 from confirmed fractal swing at bar 186."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3798.95,
+            "PriceLow": 3798.95,
+            "Midpoint": 3798.95,
+            "EventTimestampUtc": 1796675400,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3798.95 from confirmed fractal swing at bar 162."
+          }
+        ],
+        "Evidence": [
+          "3 recent CHoCH structural shift event(s) detected.",
+          "Liquidity sweep detected at 3768.18.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "HTF (H1: BEARISH) conflicts with LTF (M15: BULLISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:40:04.7882164Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:40:28.9987158Z"
+    },
+    {
+      "AnalysisId": "b485c28304c64175",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BEARISH",
+      "MarketStructure": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).",
+      "ChronologicalNarrative": null,
+      "LiquidityConditions": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "WAIT",
+      "EntryZone": "3763.6145 – 3771.5855",
+      "EntryZoneLow": 3763.6145,
+      "EntryZoneHigh": 3771.5855,
+      "SuggestedEntry": 3767.6,
+      "StopLossZone": "3742.8897 (Risk span 24.7103)",
+      "SuggestedStopLoss": 3742.8897,
+      "TargetZones": [
+        3804.6654,
+        3829.3758,
+        3854.0860
+      ],
+      "PlannedRiskReward": 2.50,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 30% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 30,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": null,
+      "UnifiedDecision": null,
+      "RiskWarnings": [
+        "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session",
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [],
+      "FinalVerdict": "Wait",
+      "Confidence": 60,
+      "Explanation": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 60%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "SupportingEvidence": [
+        "2 recent CHoCH structural shift event(s) detected.",
+        "1 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3770.06.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades."
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": null,
+      "DataSource": null,
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 0,
+      "DataFreshnessGrade": null,
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "WAIT",
+        "EntryPrice": 3767.6,
+        "StopLoss": 3742.8897,
+        "TakeProfit": 3829.3758,
+        "StopLossDistance": 24.7103,
+        "TakeProfitDistance": 61.7758,
+        "PlannedRiskReward": 2.50,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.04,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3767.6,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 177,
+        "HtfBarsAnalyzed": 200,
+        "LatestLtfTimestampUtc": 0,
+        "LatestHtfTimestampUtc": 0,
+        "HigherTimeframeBias": "BEARISH",
+        "LowerTimeframeBias": "BULLISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).",
+        "ChronologicalNarrative": null,
+        "MarketNarrativeSteps": [],
+        "MarketRegime": "TRENDING_BULL",
+        "DealingRangeZone": "PREMIUM",
+        "DealingRangePercent": 80.58,
+        "DealingRangeHigh": 3774.09,
+        "DealingRangeLow": 3740.67,
+        "LiquidityCondition": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 15.942132697106495046059216907,
+        "Ema20": 3755.3696942857569281854297531,
+        "Ema50": 3751.5978605543720327648531685,
+        "Rsi14": 56.1287012328576150593245192,
+        "AvgVolumeRatio": 0.36,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 73,
+        "FromSnapshotCache": false,
+        "DataSource": null,
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 0,
+        "DataFreshnessGrade": null,
+        "SetupClassification": null,
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [],
+        "MissingConfirmations": [],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BULLISH",
+            "PriceHigh": 3769.06,
+            "PriceLow": 3763.73,
+            "Midpoint": 3766.395,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3763.95) broke previous confirmed high (3763.73) at bar 171 (1796691600). Retail nomenclature: Bullish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.92,
+            "PriceLow": 3727.66,
+            "Midpoint": 3740.79,
+            "EventTimestampUtc": 1796605200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3740.28) broke previous confirmed low (3753.92) at bar 147 (1796605200). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3765.12,
+            "PriceLow": 3764.0,
+            "Midpoint": 3764.56,
+            "EventTimestampUtc": 1796569200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3764.51) broke previous confirmed high (3764) at bar 137 (1796569200). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3770.06,
+            "Midpoint": 3772.075,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3770.06) with High of 3774.09, but closed back inside (3757.13) at bar 169 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3763.73,
+            "Midpoint": 3768.91,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3763.73) with High of 3774.09, but closed back inside (3757.13) at bar 169 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3695.18,
+            "PriceLow": 3647.7,
+            "Midpoint": 3671.44,
+            "EventTimestampUtc": 1796392800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 47.4800 between bar 86 High (3647.7) and bar 88 Low (3695.18) confirmed at bar 88. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3619.71,
+            "PriceLow": 3612.53,
+            "Midpoint": 3616.12,
+            "EventTimestampUtc": 1796202000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.1800 between bar 33 High (3612.53) and bar 35 Low (3619.71) confirmed at bar 35. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3594.32,
+            "PriceLow": 3588.5,
+            "Midpoint": 3591.41,
+            "EventTimestampUtc": 1796187600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 5.8200 between bar 29 High (3588.5) and bar 31 Low (3594.32) confirmed at bar 31. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3762.04,
+            "PriceLow": 3740.67,
+            "Midpoint": 3751.355,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3740.67 - 3762.04) at bar 170 preceding volatility expansion at bar 171 (1796691600). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3755.05,
+            "Midpoint": 3764.57,
+            "EventTimestampUtc": 1796688000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3755.05 - 3774.09) at bar 169 preceding volatility expansion at bar 170 (1796688000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3745.0,
+            "PriceLow": 3724.43,
+            "Midpoint": 3734.715,
+            "EventTimestampUtc": 1796652000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3724.43 - 3745) at bar 159 preceding volatility expansion at bar 160 (1796652000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3740.67,
+            "PriceLow": 3740.67,
+            "Midpoint": 3740.67,
+            "EventTimestampUtc": 1796698800,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3740.67 from confirmed fractal swing at bar 170."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3774.09,
+            "Midpoint": 3774.09,
+            "EventTimestampUtc": 1796695200,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3774.09 from confirmed fractal swing at bar 169."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3725.94,
+            "PriceLow": 3725.94,
+            "Midpoint": 3725.94,
+            "EventTimestampUtc": 1796673600,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3725.94 from confirmed fractal swing at bar 163."
+          }
+        ],
+        "Evidence": [
+          "2 recent CHoCH structural shift event(s) detected.",
+          "1 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3770.06.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:17:35.8446694Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:17:35.8520316Z"
+    },
+    {
+      "AnalysisId": "0c9af92987de4961",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BEARISH",
+      "MarketStructure": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).",
+      "ChronologicalNarrative": null,
+      "LiquidityConditions": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "WAIT",
+      "EntryZone": "3763.6145 – 3771.5855",
+      "EntryZoneLow": 3763.6145,
+      "EntryZoneHigh": 3771.5855,
+      "SuggestedEntry": 3767.6,
+      "StopLossZone": "3742.8897 (Risk span 24.7103)",
+      "SuggestedStopLoss": 3742.8897,
+      "TargetZones": [
+        3804.6654,
+        3829.3758,
+        3854.0860
+      ],
+      "PlannedRiskReward": 2.50,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 30% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 30,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": null,
+      "UnifiedDecision": null,
+      "RiskWarnings": [
+        "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session",
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [],
+      "FinalVerdict": "Wait",
+      "Confidence": 60,
+      "Explanation": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 60%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "SupportingEvidence": [
+        "2 recent CHoCH structural shift event(s) detected.",
+        "1 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3770.06.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades."
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": null,
+      "DataSource": null,
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 0,
+      "DataFreshnessGrade": null,
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "WAIT",
+        "EntryPrice": 3767.6,
+        "StopLoss": 3742.8897,
+        "TakeProfit": 3829.3758,
+        "StopLossDistance": 24.7103,
+        "TakeProfitDistance": 61.7758,
+        "PlannedRiskReward": 2.50,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.04,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3767.6,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 177,
+        "HtfBarsAnalyzed": 200,
+        "LatestLtfTimestampUtc": 0,
+        "LatestHtfTimestampUtc": 0,
+        "HigherTimeframeBias": "BEARISH",
+        "LowerTimeframeBias": "BULLISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).",
+        "ChronologicalNarrative": null,
+        "MarketNarrativeSteps": [],
+        "MarketRegime": "TRENDING_BULL",
+        "DealingRangeZone": "PREMIUM",
+        "DealingRangePercent": 80.58,
+        "DealingRangeHigh": 3774.09,
+        "DealingRangeLow": 3740.67,
+        "LiquidityCondition": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 15.942132697106495046059216907,
+        "Ema20": 3755.3696942857569281854297531,
+        "Ema50": 3751.5978605543720327648531685,
+        "Rsi14": 56.1287012328576150593245192,
+        "AvgVolumeRatio": 0.36,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 73,
+        "FromSnapshotCache": false,
+        "DataSource": null,
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 0,
+        "DataFreshnessGrade": null,
+        "SetupClassification": null,
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [],
+        "MissingConfirmations": [],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BULLISH",
+            "PriceHigh": 3769.06,
+            "PriceLow": 3763.73,
+            "Midpoint": 3766.395,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3763.95) broke previous confirmed high (3763.73) at bar 171 (1796691600). Retail nomenclature: Bullish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.92,
+            "PriceLow": 3727.66,
+            "Midpoint": 3740.79,
+            "EventTimestampUtc": 1796605200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3740.28) broke previous confirmed low (3753.92) at bar 147 (1796605200). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3765.12,
+            "PriceLow": 3764.0,
+            "Midpoint": 3764.56,
+            "EventTimestampUtc": 1796569200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3764.51) broke previous confirmed high (3764) at bar 137 (1796569200). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3770.06,
+            "Midpoint": 3772.075,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3770.06) with High of 3774.09, but closed back inside (3757.13) at bar 169 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3763.73,
+            "Midpoint": 3768.91,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3763.73) with High of 3774.09, but closed back inside (3757.13) at bar 169 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3695.18,
+            "PriceLow": 3647.7,
+            "Midpoint": 3671.44,
+            "EventTimestampUtc": 1796392800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 47.4800 between bar 86 High (3647.7) and bar 88 Low (3695.18) confirmed at bar 88. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3619.71,
+            "PriceLow": 3612.53,
+            "Midpoint": 3616.12,
+            "EventTimestampUtc": 1796202000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.1800 between bar 33 High (3612.53) and bar 35 Low (3619.71) confirmed at bar 35. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3594.32,
+            "PriceLow": 3588.5,
+            "Midpoint": 3591.41,
+            "EventTimestampUtc": 1796187600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 5.8200 between bar 29 High (3588.5) and bar 31 Low (3594.32) confirmed at bar 31. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3762.04,
+            "PriceLow": 3740.67,
+            "Midpoint": 3751.355,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3740.67 - 3762.04) at bar 170 preceding volatility expansion at bar 171 (1796691600). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3755.05,
+            "Midpoint": 3764.57,
+            "EventTimestampUtc": 1796688000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3755.05 - 3774.09) at bar 169 preceding volatility expansion at bar 170 (1796688000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3745.0,
+            "PriceLow": 3724.43,
+            "Midpoint": 3734.715,
+            "EventTimestampUtc": 1796652000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3724.43 - 3745) at bar 159 preceding volatility expansion at bar 160 (1796652000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3740.67,
+            "PriceLow": 3740.67,
+            "Midpoint": 3740.67,
+            "EventTimestampUtc": 1796698800,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3740.67 from confirmed fractal swing at bar 170."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3774.09,
+            "Midpoint": 3774.09,
+            "EventTimestampUtc": 1796695200,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3774.09 from confirmed fractal swing at bar 169."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3725.94,
+            "PriceLow": 3725.94,
+            "Midpoint": 3725.94,
+            "EventTimestampUtc": 1796673600,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3725.94 from confirmed fractal swing at bar 163."
+          }
+        ],
+        "Evidence": [
+          "2 recent CHoCH structural shift event(s) detected.",
+          "1 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3770.06.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:17:24.5708044Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:17:24.5788724Z"
+    },
+    {
+      "AnalysisId": "eac61696a3e84d3f",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BEARISH",
+      "MarketStructure": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).",
+      "ChronologicalNarrative": null,
+      "LiquidityConditions": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "WAIT",
+      "EntryZone": "3763.6145 – 3771.5855",
+      "EntryZoneLow": 3763.6145,
+      "EntryZoneHigh": 3771.5855,
+      "SuggestedEntry": 3767.6,
+      "StopLossZone": "3742.8897 (Risk span 24.7103)",
+      "SuggestedStopLoss": 3742.8897,
+      "TargetZones": [
+        3804.6654,
+        3829.3758,
+        3854.0860
+      ],
+      "PlannedRiskReward": 2.50,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 30% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 30,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": null,
+      "UnifiedDecision": null,
+      "RiskWarnings": [
+        "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session",
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [],
+      "FinalVerdict": "Wait",
+      "Confidence": 60,
+      "Explanation": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 60%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "SupportingEvidence": [
+        "2 recent CHoCH structural shift event(s) detected.",
+        "1 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3770.06.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades."
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": null,
+      "DataSource": null,
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 0,
+      "DataFreshnessGrade": null,
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "WAIT",
+        "EntryPrice": 3767.6,
+        "StopLoss": 3742.8897,
+        "TakeProfit": 3829.3758,
+        "StopLossDistance": 24.7103,
+        "TakeProfitDistance": 61.7758,
+        "PlannedRiskReward": 2.50,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.04,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3767.6,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 180,
+        "HtfBarsAnalyzed": 200,
+        "LatestLtfTimestampUtc": 0,
+        "LatestHtfTimestampUtc": 0,
+        "HigherTimeframeBias": "BEARISH",
+        "LowerTimeframeBias": "BULLISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).",
+        "ChronologicalNarrative": null,
+        "MarketNarrativeSteps": [],
+        "MarketRegime": "TRENDING_BULL",
+        "DealingRangeZone": "PREMIUM",
+        "DealingRangePercent": 80.58,
+        "DealingRangeHigh": 3774.09,
+        "DealingRangeLow": 3740.67,
+        "LiquidityCondition": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 15.942121371709567546643739021,
+        "Ema20": 3755.3696935751718783519366402,
+        "Ema50": 3751.6053449622630292196137551,
+        "Rsi14": 56.128694503764064538124836654,
+        "AvgVolumeRatio": 0.36,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 73,
+        "FromSnapshotCache": false,
+        "DataSource": null,
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 0,
+        "DataFreshnessGrade": null,
+        "SetupClassification": null,
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [],
+        "MissingConfirmations": [],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BULLISH",
+            "PriceHigh": 3769.06,
+            "PriceLow": 3763.73,
+            "Midpoint": 3766.395,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3763.95) broke previous confirmed high (3763.73) at bar 174 (1796691600). Retail nomenclature: Bullish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.92,
+            "PriceLow": 3727.66,
+            "Midpoint": 3740.79,
+            "EventTimestampUtc": 1796605200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3740.28) broke previous confirmed low (3753.92) at bar 150 (1796605200). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3765.12,
+            "PriceLow": 3764.0,
+            "Midpoint": 3764.56,
+            "EventTimestampUtc": 1796569200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3764.51) broke previous confirmed high (3764) at bar 140 (1796569200). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3770.06,
+            "Midpoint": 3772.075,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3770.06) with High of 3774.09, but closed back inside (3757.13) at bar 172 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3763.73,
+            "Midpoint": 3768.91,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3763.73) with High of 3774.09, but closed back inside (3757.13) at bar 172 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3695.18,
+            "PriceLow": 3647.7,
+            "Midpoint": 3671.44,
+            "EventTimestampUtc": 1796392800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 47.4800 between bar 89 High (3647.7) and bar 91 Low (3695.18) confirmed at bar 91. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3619.71,
+            "PriceLow": 3612.53,
+            "Midpoint": 3616.12,
+            "EventTimestampUtc": 1796202000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.1800 between bar 36 High (3612.53) and bar 38 Low (3619.71) confirmed at bar 38. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3594.32,
+            "PriceLow": 3588.5,
+            "Midpoint": 3591.41,
+            "EventTimestampUtc": 1796187600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 5.8200 between bar 32 High (3588.5) and bar 34 Low (3594.32) confirmed at bar 34. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3762.04,
+            "PriceLow": 3740.67,
+            "Midpoint": 3751.355,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3740.67 - 3762.04) at bar 173 preceding volatility expansion at bar 174 (1796691600). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3755.05,
+            "Midpoint": 3764.57,
+            "EventTimestampUtc": 1796688000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3755.05 - 3774.09) at bar 172 preceding volatility expansion at bar 173 (1796688000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3745.0,
+            "PriceLow": 3724.43,
+            "Midpoint": 3734.715,
+            "EventTimestampUtc": 1796652000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3724.43 - 3745) at bar 162 preceding volatility expansion at bar 163 (1796652000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3740.67,
+            "PriceLow": 3740.67,
+            "Midpoint": 3740.67,
+            "EventTimestampUtc": 1796698800,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3740.67 from confirmed fractal swing at bar 173."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3774.09,
+            "Midpoint": 3774.09,
+            "EventTimestampUtc": 1796695200,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3774.09 from confirmed fractal swing at bar 172."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3725.94,
+            "PriceLow": 3725.94,
+            "Midpoint": 3725.94,
+            "EventTimestampUtc": 1796673600,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3725.94 from confirmed fractal swing at bar 166."
+          }
+        ],
+        "Evidence": [
+          "2 recent CHoCH structural shift event(s) detected.",
+          "1 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3770.06.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:17:07.5160143Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:17:07.5254459Z"
+    },
+    {
+      "AnalysisId": "4c7c05ec3b824b26",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BEARISH",
+      "MarketStructure": "Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (45.5%).",
+      "ChronologicalNarrative": null,
+      "LiquidityConditions": "Recent Bearish sweep @ 3752.91 | BSL pool @ 3785.73",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "SELL",
+      "EntryZone": "3751.36 – 3785.73",
+      "EntryZoneLow": 3751.36,
+      "EntryZoneHigh": 3785.73,
+      "SuggestedEntry": 3768.545,
+      "StopLossZone": "3806.2728 (Risk span 37.7278)",
+      "SuggestedStopLoss": 3806.2728,
+      "TargetZones": [
+        3711.9533,
+        3674.2255,
+        3636.4977
+      ],
+      "PlannedRiskReward": 2.5,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 45% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 45,
+      "IndependentMarketBias": "BEARISH",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": null,
+      "UnifiedDecision": null,
+      "RiskWarnings": [
+        "Price is extended in DISCOUNT against optimal institutional entry pricing."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session"
+      ],
+      "SatisfiedConfirmations": [
+        "Independent Market Bias aligned (BEARISH)"
+      ],
+      "FinalVerdict": "Wait",
+      "Confidence": 76,
+      "Explanation": "XAUUSD (H1) evaluated as WAIT (SELL, Confidence 76%). Independent Market Bias: BEARISH (HTF H4: BEARISH; Structure: Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (45.5%).). Personal Brain Compatibility: 45% (PARTIAL). Missing: Active Trading Session. Planned R:R: 2.5R.",
+      "SupportingEvidence": [
+        "HTF (H4: BEARISH) and LTF (H1: BEARISH) structures aligned.",
+        "1 recent CHoCH structural shift event(s) detected.",
+        "2 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3752.91.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades.",
+        "Confirmed: Independent Market Bias aligned (BEARISH)"
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": null,
+      "DataSource": null,
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 0,
+      "DataFreshnessGrade": null,
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "SELL",
+        "EntryPrice": 3768.545,
+        "StopLoss": 3806.2728,
+        "TakeProfit": 3674.2255,
+        "StopLossDistance": 37.7278,
+        "TakeProfitDistance": 94.3195,
+        "PlannedRiskReward": 2.5,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.03,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3767.99,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 169,
+        "HtfBarsAnalyzed": 200,
+        "LatestLtfTimestampUtc": 0,
+        "LatestHtfTimestampUtc": 0,
+        "HigherTimeframeBias": "BEARISH",
+        "LowerTimeframeBias": "BEARISH",
+        "IsHtfLtfAligned": true,
+        "IndependentMarketBias": "BEARISH",
+        "MarketStructureSummary": "Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (45.5%).",
+        "ChronologicalNarrative": null,
+        "MarketNarrativeSteps": [],
+        "MarketRegime": "TRENDING_BEAR",
+        "DealingRangeZone": "DISCOUNT",
+        "DealingRangePercent": 45.48,
+        "DealingRangeHigh": 3785.73,
+        "DealingRangeLow": 3753.19,
+        "LiquidityCondition": "Recent Bearish sweep @ 3752.91 | BSL pool @ 3785.73",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 15.802165861313051724779322523,
+        "Ema20": 3768.7727424554901853356593036,
+        "Ema50": 3772.4656730844930281273991156,
+        "Rsi14": 48.533039563440010664798789012,
+        "AvgVolumeRatio": 1.0,
+        "OpportunityDirection": "SELL",
+        "TechnicalConfluenceScore": 95,
+        "FromSnapshotCache": false,
+        "DataSource": null,
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 0,
+        "DataFreshnessGrade": null,
+        "SetupClassification": null,
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [],
+        "MissingConfirmations": [],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.19,
+            "PriceLow": 3747.7,
+            "Midpoint": 3750.445,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3752.19) broke previous confirmed low (3753.19) at bar 166 (1796702400). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3817.23,
+            "PriceLow": 3793.7,
+            "Midpoint": 3805.465,
+            "EventTimestampUtc": 1796637600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3809.94) broke previous confirmed high (3793.7) at bar 148 (1796637600). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3793.7,
+            "PriceLow": 3793.34,
+            "Midpoint": 3793.52,
+            "EventTimestampUtc": 1796616000,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3793.62) broke previous confirmed high (3793.34) at bar 142 (1796616000). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3764.15,
+            "PriceLow": 3752.91,
+            "Midpoint": 3758.53,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3752.91) with High of 3764.15, but closed back inside (3752.19) at bar 166 (1796702400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3753.19,
+            "PriceLow": 3751.5,
+            "Midpoint": 3752.345,
+            "EventTimestampUtc": 1796688000,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing low (3753.19) with Low of 3751.5, but closed back inside (3758.82) at bar 162 (1796688000). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3758.84,
+            "PriceLow": 3739.58,
+            "Midpoint": 3749.21,
+            "EventTimestampUtc": 1796443200,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 19.2600 between bar 92 High (3739.58) and bar 94 Low (3758.84) confirmed at bar 94. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3704.53,
+            "PriceLow": 3658.45,
+            "Midpoint": 3681.49,
+            "EventTimestampUtc": 1796432400,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 46.0800 between bar 89 High (3658.45) and bar 91 Low (3704.53) confirmed at bar 91. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3621.22,
+            "PriceLow": 3613.89,
+            "Midpoint": 3617.555,
+            "EventTimestampUtc": 1796241600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.3300 between bar 36 High (3613.89) and bar 38 Low (3621.22) confirmed at bar 38. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3751.36,
+            "Midpoint": 3768.545,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3751.36 - 3785.73) at bar 163 preceding volatility expansion at bar 166 (1796702400). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3751.36,
+            "Midpoint": 3768.545,
+            "EventTimestampUtc": 1796695200,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3751.36 - 3785.73) at bar 163 preceding volatility expansion at bar 164 (1796695200). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3817.23,
+            "PriceLow": 3783.39,
+            "Midpoint": 3800.31,
+            "EventTimestampUtc": 1796644800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3783.39 - 3817.23) at bar 148 preceding volatility expansion at bar 150 (1796644800). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3785.73,
+            "PriceLow": 3785.73,
+            "Midpoint": 3785.73,
+            "EventTimestampUtc": 1796702400,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3785.73 from confirmed fractal swing at bar 163."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3798.95,
+            "PriceLow": 3798.95,
+            "Midpoint": 3798.95,
+            "EventTimestampUtc": 1796680800,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3798.95 from confirmed fractal swing at bar 157."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3823.65,
+            "PriceLow": 3823.65,
+            "Midpoint": 3823.65,
+            "EventTimestampUtc": 1796652000,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3823.65 from confirmed fractal swing at bar 149."
+          }
+        ],
+        "Evidence": [
+          "HTF (H4: BEARISH) and LTF (H1: BEARISH) structures aligned.",
+          "1 recent CHoCH structural shift event(s) detected.",
+          "2 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3752.91.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped."
+        ],
+        "Warnings": [
+          "Price is extended in DISCOUNT against optimal institutional entry pricing."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:11:54.6550678Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:11:54.6726397Z"
+    },
+    {
+      "AnalysisId": "82d18dcca9074a0e",
+      "Instrument": "XAUUSD",
+      "CurrentTimeframe": "H1",
+      "HigherTimeframe": "H4",
+      "HigherTimeframeBias": "BEARISH",
+      "MarketStructure": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (74.8%).",
+      "ChronologicalNarrative": null,
+      "LiquidityConditions": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+      "IdentifiedSetup": "Fair Value Gap & Liquidity Sweep",
+      "Direction": "WAIT",
+      "EntryZone": "3761.7102 – 3769.6498",
+      "EntryZoneLow": 3761.7102,
+      "EntryZoneHigh": 3769.6498,
+      "SuggestedEntry": 3765.68,
+      "StopLossZone": "3741.0672 (Risk span 24.6128)",
+      "SuggestedStopLoss": 3741.0672,
+      "TargetZones": [
+        3802.5992,
+        3827.2120,
+        3851.8248
+      ],
+      "PlannedRiskReward": 2.5,
+      "PersonalStrategyCompatibility": "Fair Value Gap & Liquidity Sweep: 30% compatible (PARTIAL). Aligned within strategy & personal style parameters.",
+      "PersonalCompatibilityScore": 30,
+      "IndependentMarketBias": "NEUTRAL",
+      "BrainVsMarketAlignment": "PARTIAL",
+      "HistoricalSetupStatistics": {
+        "DataSourceLabel": "PERSONAL_JOURNAL",
+        "SetupName": "Discretionary / Untagged",
+        "SetupFrequency": 274,
+        "WinRate": 28.83,
+        "AveragePlannedRR": 15.63,
+        "AverageRealizedRR": -0.59,
+        "PlannedVsRealizedDeltaRR": -16.22,
+        "Expectancy": -7.64,
+        "NetProfit": -2092.66,
+        "ProfitFactor": 0.72,
+        "MaxDrawdownPercent": 26.05,
+        "MaxLosingStreak": 30,
+        "CurrentLosingStreak": 1,
+        "SimilarityPercent": 20,
+        "BestSession": "London Session",
+        "BestTimeframe": "Intraday (M15-H1)",
+        "BestRegime": "Bearish Direction Trades",
+        "SessionPerformance": [
+          {
+            "SliceName": "New York Session",
+            "Trades": 100,
+            "Wins": 31,
+            "WinRate": 31.00,
+            "NetProfit": -377.39,
+            "Expectancy": -3.77
+          },
+          {
+            "SliceName": "London Session",
+            "Trades": 96,
+            "Wins": 34,
+            "WinRate": 35.42,
+            "NetProfit": 13.24,
+            "Expectancy": 0.14
+          },
+          {
+            "SliceName": "Asian Session",
+            "Trades": 78,
+            "Wins": 14,
+            "WinRate": 17.95,
+            "NetProfit": -1728.51,
+            "Expectancy": -22.16
+          }
+        ],
+        "TimeframePerformance": [
+          {
+            "SliceName": "Scalp (<=30m / M1-M5)",
+            "Trades": 205,
+            "Wins": 42,
+            "WinRate": 20.49,
+            "NetProfit": -3348.90,
+            "Expectancy": -16.34
+          },
+          {
+            "SliceName": "Intraday (M15-H1)",
+            "Trades": 63,
+            "Wins": 32,
+            "WinRate": 50.79,
+            "NetProfit": 856.23,
+            "Expectancy": 13.59
+          },
+          {
+            "SliceName": "Multi-Day Swing (D1+)",
+            "Trades": 3,
+            "Wins": 3,
+            "WinRate": 100.0,
+            "NetProfit": 433.95,
+            "Expectancy": 144.65
+          },
+          {
+            "SliceName": "Session Swing (H1-H4)",
+            "Trades": 3,
+            "Wins": 2,
+            "WinRate": 66.67,
+            "NetProfit": -33.94,
+            "Expectancy": -11.31
+          }
+        ],
+        "MarketRegimePerformance": [
+          {
+            "SliceName": "Bearish Direction Trades",
+            "Trades": 166,
+            "Wins": 48,
+            "WinRate": 28.92,
+            "NetProfit": -538.70,
+            "Expectancy": -3.25
+          },
+          {
+            "SliceName": "Bullish Direction Trades",
+            "Trades": 108,
+            "Wins": 31,
+            "WinRate": 28.70,
+            "NetProfit": -1553.96,
+            "Expectancy": -14.39
+          }
+        ],
+        "HasSufficientData": true
+      },
+      "SimilarHistoricalSetups": null,
+      "UnifiedDecision": null,
+      "RiskWarnings": [
+        "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+      ],
+      "MissingConfirmations": [
+        "Active Trading Session",
+        "Clear directional break of structure (BOS/CHoCH)"
+      ],
+      "SatisfiedConfirmations": [],
+      "FinalVerdict": "Wait",
+      "Confidence": 62,
+      "Explanation": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 62%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (74.8%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "SupportingEvidence": [
+        "2 recent CHoCH structural shift event(s) detected.",
+        "1 BOS continuation break(s) detected.",
+        "Liquidity sweep detected at 3770.06.",
+        "3 unmitigated FVG zone(s) nearby.",
+        "3 active Order Block origin(s) mapped.",
+        "Volume expansion 2.07x above 20-bar average.",
+        "Historical Journal (PERSONAL_JOURNAL): 'Discretionary / Untagged' has 28.8% WR and $-7.64/trade expectancy across 274 trades."
+      ],
+      "HasSufficientData": true,
+      "ProviderUsed": "GoogleGemini + DeterministicQuant",
+      "InvalidationLevel": null,
+      "DataSource": null,
+      "IsDataStale": false,
+      "LastCandleAgeSeconds": 0,
+      "DataFreshnessGrade": null,
+      "RiskEvaluation": {
+        "Symbol": "XAUUSD",
+        "Direction": "WAIT",
+        "EntryPrice": 3765.68,
+        "StopLoss": 3741.0672,
+        "TakeProfit": 3827.2120,
+        "StopLossDistance": 24.6128,
+        "TakeProfitDistance": 61.5320,
+        "PlannedRiskReward": 2.5,
+        "AccountBalance": 10000.0,
+        "RequestedRiskPercent": 1.0,
+        "EstimatedPositionRiskAmount": 100.00,
+        "RecommendedLots": 0.04,
+        "IsPoorRiskReward": false,
+        "IsOvertradingRisk": false,
+        "IsRevengeTradingRisk": false,
+        "TradesTodayCount": 0,
+        "RecentConsecutiveLosses": 1,
+        "RiskScore": 85,
+        "RiskWarnings": [],
+        "Suggestions": [
+          "Your Personal Brain shows 63.1% SL compliance — enforce bracket SL placement on every setup."
+        ]
+      },
+      "MarketIntelligence": {
+        "Symbol": "XAUUSD",
+        "Timeframe": "H1",
+        "HigherTimeframe": "H4",
+        "CurrentPrice": 3765.68,
+        "HasSufficientData": true,
+        "InsufficientDataReason": null,
+        "BarsAnalyzed": 180,
+        "HtfBarsAnalyzed": 200,
+        "LatestLtfTimestampUtc": 0,
+        "LatestHtfTimestampUtc": 0,
+        "HigherTimeframeBias": "BEARISH",
+        "LowerTimeframeBias": "BULLISH",
+        "IsHtfLtfAligned": false,
+        "IndependentMarketBias": "NEUTRAL",
+        "MarketStructureSummary": "Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (74.8%).",
+        "ChronologicalNarrative": null,
+        "MarketNarrativeSteps": [],
+        "MarketRegime": "TRENDING_BULL",
+        "DealingRangeZone": "PREMIUM",
+        "DealingRangePercent": 74.84,
+        "DealingRangeHigh": 3774.09,
+        "DealingRangeLow": 3740.67,
+        "LiquidityCondition": "Recent Bearish sweep @ 3770.06 | BSL pool @ 3774.09 | SSL pool @ 3740.67",
+        "ActiveTradingSession": "Asia",
+        "Atr14": 15.879264228852424689500881879,
+        "Ema20": 3755.1868364323147354947937830,
+        "Ema50": 3751.5300508446159703960843433,
+        "Rsi14": 55.395595273265588565619372721,
+        "AvgVolumeRatio": 2.07,
+        "OpportunityDirection": "NONE",
+        "TechnicalConfluenceScore": 77,
+        "FromSnapshotCache": false,
+        "DataSource": null,
+        "IsDataStale": false,
+        "LastCandleAgeSeconds": 0,
+        "DataFreshnessGrade": null,
+        "SetupClassification": null,
+        "PotentialEntryPrice": null,
+        "InvalidationLevel": null,
+        "ScannerReasons": [],
+        "MissingConfirmations": [],
+        "KeyZones": [
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BULLISH",
+            "PriceHigh": 3769.06,
+            "PriceLow": 3763.73,
+            "Midpoint": 3766.395,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3763.95) broke previous confirmed high (3763.73) at bar 174 (1796691600). Retail nomenclature: Bullish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "CHOCH",
+            "Direction": "BEARISH",
+            "PriceHigh": 3753.92,
+            "PriceLow": 3727.66,
+            "Midpoint": 3740.79,
+            "EventTimestampUtc": 1796605200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3740.28) broke previous confirmed low (3753.92) at bar 150 (1796605200). Retail nomenclature: Bearish CHOCH (Trend Reversal)."
+          },
+          {
+            "ZoneType": "BOS",
+            "Direction": "BULLISH",
+            "PriceHigh": 3765.12,
+            "PriceLow": 3764.0,
+            "Midpoint": 3764.56,
+            "EventTimestampUtc": 1796569200,
+            "IsMitigated": false,
+            "Explanation": "Price Close (3764.51) broke previous confirmed high (3764) at bar 140 (1796569200). Retail nomenclature: Bullish BOS (Continuation)."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3770.06,
+            "Midpoint": 3772.075,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3770.06) with High of 3774.09, but closed back inside (3757.13) at bar 172 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "LIQUIDITYSWEEP",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3763.73,
+            "Midpoint": 3768.91,
+            "EventTimestampUtc": 1796684400,
+            "IsMitigated": false,
+            "Explanation": "Price pierced confirmed swing high (3763.73) with High of 3774.09, but closed back inside (3757.13) at bar 172 (1796684400). Retail nomenclature: Liquidity Sweep / Turtle Soup."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3695.18,
+            "PriceLow": 3647.7,
+            "Midpoint": 3671.44,
+            "EventTimestampUtc": 1796392800,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 47.4800 between bar 89 High (3647.7) and bar 91 Low (3695.18) confirmed at bar 91. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3619.71,
+            "PriceLow": 3612.53,
+            "Midpoint": 3616.12,
+            "EventTimestampUtc": 1796202000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 7.1800 between bar 36 High (3612.53) and bar 38 Low (3619.71) confirmed at bar 38. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "FAIRVALUEGAP",
+            "Direction": "BULLISH",
+            "PriceHigh": 3594.32,
+            "PriceLow": 3588.5,
+            "Midpoint": 3591.41,
+            "EventTimestampUtc": 1796187600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic price gap of 5.8200 between bar 32 High (3588.5) and bar 34 Low (3594.32) confirmed at bar 34. Retail nomenclature: Fair Value Gap."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3762.04,
+            "PriceLow": 3740.67,
+            "Midpoint": 3751.355,
+            "EventTimestampUtc": 1796691600,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3740.67 - 3762.04) at bar 173 preceding volatility expansion at bar 174 (1796691600). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3755.05,
+            "Midpoint": 3764.57,
+            "EventTimestampUtc": 1796688000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3755.05 - 3774.09) at bar 172 preceding volatility expansion at bar 173 (1796688000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "ORDERBLOCK",
+            "Direction": "BULLISH",
+            "PriceHigh": 3745.0,
+            "PriceLow": 3724.43,
+            "Midpoint": 3734.715,
+            "EventTimestampUtc": 1796652000,
+            "IsMitigated": false,
+            "Explanation": "Algorithmic origin zone (3724.43 - 3745) at bar 162 preceding volatility expansion at bar 163 (1796652000). Retail nomenclature: Order Block (OB)."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3740.67,
+            "PriceLow": 3740.67,
+            "Midpoint": 3740.67,
+            "EventTimestampUtc": 1796698800,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3740.67 from confirmed fractal swing at bar 173."
+          },
+          {
+            "ZoneType": "BUYSIDELIQUIDITY",
+            "Direction": "BEARISH",
+            "PriceHigh": 3774.09,
+            "PriceLow": 3774.09,
+            "Midpoint": 3774.09,
+            "EventTimestampUtc": 1796695200,
+            "IsMitigated": false,
+            "Explanation": "Resting Buy-side Liquidity Pool (BSL) at price 3774.09 from confirmed fractal swing at bar 172."
+          },
+          {
+            "ZoneType": "SELLSIDELIQUIDITY",
+            "Direction": "BULLISH",
+            "PriceHigh": 3725.94,
+            "PriceLow": 3725.94,
+            "Midpoint": 3725.94,
+            "EventTimestampUtc": 1796673600,
+            "IsMitigated": false,
+            "Explanation": "Resting Sell-side Liquidity Pool (SSL) at price 3725.94 from confirmed fractal swing at bar 166."
+          }
+        ],
+        "Evidence": [
+          "2 recent CHoCH structural shift event(s) detected.",
+          "1 BOS continuation break(s) detected.",
+          "Liquidity sweep detected at 3770.06.",
+          "3 unmitigated FVG zone(s) nearby.",
+          "3 active Order Block origin(s) mapped.",
+          "Volume expansion 2.07x above 20-bar average."
+        ],
+        "Warnings": [
+          "HTF (H4: BEARISH) conflicts with LTF (H1: BULLISH)."
+        ],
+        "AnalyzedAtUtc": "2026-12-08T06:11:15.3870326Z"
+      },
+      "ReadOnlyNotice": "MyTradeLab operates strictly in read-only and analytical mode. Live trade execution and broker order routing are prohibited by architecture.",
+      "GeneratedAtUtc": "2026-12-08T06:11:15.5280909Z"
+    }
+  ],
+  "DecisionComparisons": [
+    {
+      "ComparisonId": "89bbd8ebe6f8",
+      "TradeId": null,
+      "AnalysisId": "c8a7293032f34206",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T15:28:15.117302Z",
+      "ActualDecision": "ANALYZED_BUY",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "For instrument XAUUSD on the H1 timeframe, the FinalVerdict is Wait with a 64% confidence. The IndependentMarketBias is NEUTRAL while the HigherTimeframeBias is BULLISH, resulting in PARTIAL BrainVsMarketAlignment. The PlannedRiskReward is 2.5. Missing confirmations include Clear directional break of structure (BOS/CHoCH). Risk warnings highlight that HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH).",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "b697f7622490",
+      "TradeId": null,
+      "AnalysisId": "e29f33df53e34d8c",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T06:45:35.9008277Z",
+      "ActualDecision": "ANALYZED_WAIT",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "The current instrument is XAUUSD on the H1 timeframe. The Final Verdict is Wait with a 60 confidence score. The Independent Market Bias is NEUTRAL while the Higher Timeframe Bias is BULLISH. Brain Vs Market Alignment shows PARTIAL alignment and the Planned Risk Reward is 2.50. The missing confirmations include Active Trading Session and Clear directional break of structure (BOS/CHoCH). Risk warnings note that HTF (H4: BULLISH) conflicts with LTF (H1: BEARISH).",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "21a2a1b224d4",
+      "TradeId": null,
+      "AnalysisId": "1cc9bbf6d81c4471",
+      "Symbol": "XAUUSD",
+      "Timeframe": "M15",
+      "DecisionTimeUtc": "2026-12-08T06:40:28.9987158Z",
+      "ActualDecision": "BUY",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "DIVERGENT",
+      "AgreementRationale": "For instrument XAUUSD on timeframe M15, the final verdict is Wait with a confidence of 45. The independent market bias is NEUTRAL and the higher timeframe bias is BEARISH, resulting in conflicting brain versus market alignment. The planned risk-to-reward ratio is 2.50. Missing confirmations include Active Trading Session and Clear directional break of structure (BOS/CHoCH). Risk warnings note that HTF (H1: BEARISH) conflicts with LTF (M15: BULLISH).",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "6027b37f7651",
+      "TradeId": null,
+      "AnalysisId": "b485c28304c64175",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T06:17:35.8520316Z",
+      "ActualDecision": "ANALYZED_WAIT",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 60%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "a5aea3e2cfae",
+      "TradeId": null,
+      "AnalysisId": "0c9af92987de4961",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T06:17:24.5788724Z",
+      "ActualDecision": "ANALYZED_WAIT",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 60%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "d0c5d3fb8a9b",
+      "TradeId": null,
+      "AnalysisId": "eac61696a3e84d3f",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T06:17:07.5254459Z",
+      "ActualDecision": "ANALYZED_WAIT",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 60%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (80.6%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "c213327e7b28",
+      "TradeId": null,
+      "AnalysisId": "4c7c05ec3b824b26",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T06:11:54.6726397Z",
+      "ActualDecision": "ANALYZED_SELL",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "BEARISH",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "XAUUSD (H1) evaluated as WAIT (SELL, Confidence 76%). Independent Market Bias: BEARISH (HTF H4: BEARISH; Structure: Bearish CHOCH @ 3753.19; 3 active OB(s), 3 active FVG(s), Zone: DISCOUNT (45.5%).). Personal Brain Compatibility: 45% (PARTIAL). Missing: Active Trading Session. Planned R:R: 2.5R.",
+      "WasOutcomeAlignedWithAi": null
+    },
+    {
+      "ComparisonId": "3651341deefa",
+      "TradeId": null,
+      "AnalysisId": "82d18dcca9074a0e",
+      "Symbol": "XAUUSD",
+      "Timeframe": "H1",
+      "DecisionTimeUtc": "2026-12-08T06:11:15.5280909Z",
+      "ActualDecision": "ANALYZED_WAIT",
+      "PersonalBrainRecommendation": "WAIT / REJECT",
+      "IndependentMarketBias": "NEUTRAL",
+      "ActualOutcome": "PENDING_OUTCOME",
+      "RealizedNetProfit": null,
+      "RealizedRMultiple": null,
+      "AgreementStatus": "PARTIAL_AGREEMENT",
+      "AgreementRationale": "XAUUSD (H1) evaluated as WAIT (WAIT, Confidence 62%). Independent Market Bias: NEUTRAL (HTF H4: BEARISH; Structure: Bullish CHOCH @ 3763.73; 3 active OB(s), 3 active FVG(s), Zone: PREMIUM (74.8%).). Personal Brain Compatibility: 30% (PARTIAL). Missing: Active Trading Session; Clear directional break of structure (BOS/CHoCH). Planned R:R: 2.5R.",
+      "WasOutcomeAlignedWithAi": null
+    }
+  ],
+  "OutcomeAttributions": [],
+  "LearningHistory": [],
+  "AlertHistory": [],
+  "LastUpdatedUtc": "2026-12-08T15:28:22.1056371Z"
+}

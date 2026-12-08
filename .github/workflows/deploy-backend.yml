@@ -1,0 +1,44 @@
+name: Build and Deploy Backend to MonsterASP.NET
+
+on:
+  workflow_dispatch:
+  # Uncomment below after adding your MonsterASP.NET Web Deploy secrets in GitHub Settings -> Secrets:
+  # push:
+  #   branches: [ main ]
+  #   paths:
+  #     - 'api/**'
+
+jobs:
+  build_and_deploy:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup NuGet
+        uses: nuget/setup-nuget@v2
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Restore NuGet packages
+        run: nuget restore api/ProjectAPI.sln
+
+      - name: Build and Package Web API (Release)
+        run: >
+          msbuild api/ProjectAPI/ProjectAPI.csproj
+          /p:Configuration=Release
+          /p:DeployOnBuild=true
+          /p:WebPublishMethod=FileSystem
+          /p:PublishUrl="${{ github.workspace }}\publish_out"
+          /p:DeleteExistingFiles=True
+
+      - name: Deploy to MonsterASP.NET via WebDeploy
+        uses: rasmusbuchholdt/simply-web-deploy@2.1.0
+        with:
+          website-name: ${{ secrets.WEBSITE_NAME }}
+          server-computer-name: ${{ secrets.SERVER_COMPUTER_NAME }}
+          server-username: ${{ secrets.SERVER_USERNAME }}
+          server-password: ${{ secrets.SERVER_PASSWORD }}
+          source-path: publish_out

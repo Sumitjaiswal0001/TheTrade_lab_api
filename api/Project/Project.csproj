@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C9661A35-327A-481A-A604-2443329D4982}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Project</RootNamespace>
+    <AssemblyName>Project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.5.6\lib\net45\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=1.3.3.11, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942, processorArchitecture=MSIL">
+      <HintPath>..\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AppData.cs" />
+    <Compile Include="Backup.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="City.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Company.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ConstantData.cs" />
+    <Compile Include="ConstantString.cs" />
+    <Compile Include="CryptoEngine.cs" />
+    <Compile Include="CryptoJs.cs" />
+    <Compile Include="Database.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Department.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Designation.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="District.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Enumerator.cs" />
+    <Compile Include="LoginLog.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MamtaNetralay.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MamtaNetralay.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MamtaNetralay.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="MamtaNetralay.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MamtaNetralay.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Menu.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ModalClasses.cs" />
+    <Compile Include="Page.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="PageGroup.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Role.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RoleMenu.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Staff.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StaffLogin.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StaffLoginRole.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="State.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StateMaster.cs">
+      <DependentUpon>MamtaNetralay.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TradingAccount.cs" />
+    <Compile Include="Trade.cs" />
+    <Compile Include="AccountRule.cs" />
+    <Compile Include="MyTradeLabEntities.cs" />
+    <Compile Include="ExecutionGuard.cs" />
+    <Compile Include="Security\AuthTokenService.cs" />
+    <Compile Include="Security\PasswordSecurityService.cs" />
+    <Compile Include="Security\LoginRateLimiter.cs" />
+    <Compile Include="Security\SecretConfigurationResolver.cs" />
+    <Compile Include="RiskEngine.cs" />
+    <Compile Include="InstrumentSpecification.cs" />
+    <Compile Include="InstrumentSpecificationService.cs" />
+    <Compile Include="BulkImportEngine.cs" />
+    <Compile Include="Mt5CsvParser.cs" />
+    <Compile Include="ExcelImportEngine.cs" />
+    <Compile Include="TradeReconciliationEngine.cs" />
+    <Compile Include="MetaApiAccount.cs" />
+    <Compile Include="Mt5Deal.cs" />
+    <Compile Include="Mt5Order.cs" />
+    <Compile Include="Mt5Position.cs" />
+    <Compile Include="AccountSnapshot.cs" />
+    <Compile Include="SyncHistory.cs" />
+    <Compile Include="MetaApi\MetaApiConfiguration.cs" />
+    <Compile Include="MetaApi\MetaApiCredentialCrypto.cs" />
+    <Compile Include="MetaApi\MetaApiModels.cs" />
+    <Compile Include="MetaApi\MetaApiTradeAggregationEngine.cs" />
+    <Compile Include="MetaApi\MetaApiAnalyticsEngine.cs" />
+    <Compile Include="DeltaExchangeAccount.cs" />
+    <Compile Include="DeltaExchangeFill.cs" />
+    <Compile Include="DeltaExchangePosition.cs" />
+    <Compile Include="DeltaExchange\DeltaExchangeCredentialCrypto.cs" />
+    <Compile Include="DeltaExchange\DeltaExchangeModels.cs" />
+    <Compile Include="DeltaExchange\DeltaExchangeReconciliationEngine.cs" />
+    <Compile Include="Strategy.cs" />
+    <Compile Include="StrategyVersion.cs" />
+    <Compile Include="StrategyRule.cs" />
+    <Compile Include="StrategyVersionAudit.cs" />
+    <Compile Include="StrategyInterpretationLog.cs" />
+    <Compile Include="Gemini\AiTradeReviewDto.cs" />
+    <Compile Include="Gemini\AiWeeklyDebriefDto.cs" />
+    <Compile Include="Gemini\AiChatResponseDto.cs" />
+    <Compile Include="Gemini\AiGatewayDtos.cs" />
+    <Compile Include="AiTraderClone\AiTraderModels.cs" />
+    <Compile Include="PreMarketPlan.cs" />
+    <Compile Include="Reflection.cs" />
+    <Compile Include="StudyEntry.cs" />
+    <Compile Include="TradingGoal.cs" />
+    <Compile Include="SystemChecklistCriterion.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EntityDeploy Include="MamtaNetralay.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>MamtaNetralay.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Config" />
+    <None Include="MamtaNetralay.edmx.diagram">
+      <DependentUpon>MamtaNetralay.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MamtaNetralay.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>MamtaNetralay.Context.cs</LastGenOutput>
+      <DependentUpon>MamtaNetralay.edmx</DependentUpon>
+    </Content>
+    <Content Include="MamtaNetralay.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>MamtaNetralay.edmx</DependentUpon>
+      <LastGenOutput>MamtaNetralay.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

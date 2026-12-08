@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="bac6db653d794deebe90666e47cafd4f" Name="Diagram1">
+        <EntityTypeShape EntityType="MamtaNetralayModel.App" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Backup" Width="1.5" PointX="5.25" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.City" Width="1.5" PointX="9.75" PointY="28.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Company" Width="1.5" PointX="7.5" PointY="18.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Database" Width="1.5" PointX="5.25" PointY="11.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Department" Width="1.5" PointX="0.75" PointY="17.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Designation" Width="1.5" PointX="0.75" PointY="14.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.District" Width="1.5" PointX="9.75" PointY="38.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.LoginLog" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Menu" Width="1.5" PointX="10.5" PointY="20.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Page" Width="1.5" PointX="12.75" PointY="25.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.PageGroup" Width="1.5" PointX="7.5" PointY="31.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Role" Width="1.5" PointX="7.5" PointY="34.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.RoleMenu" Width="1.5" PointX="12.75" PointY="29.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.Staff" Width="1.5" PointX="3" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.StaffLogin" Width="1.5" PointX="5.25" PointY="19.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.StaffLoginRole" Width="1.5" PointX="9.75" PointY="25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.State" Width="1.5" PointX="7.5" PointY="38.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MamtaNetralayModel.StateMaster" Width="1.5" PointX="4.75" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Backup_Staff" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_City_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_City_State" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Company_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Database_Staff" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Database_Staff1" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Staff_Department" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Staff_Designation" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_District_State" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Menu_Menu" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Menu_Page" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Menu_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_RoleMenu_Menu" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Page_PageGroup" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Page_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_PageGroup_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Role_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_RoleMenu_Role" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_StaffLoginRole_StaffLoginRole" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_RoleMenu_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_Staff_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_StaffLogin_Staff" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_StaffLogin_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_StaffLogin_StaffLogin1" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_StaffLoginRole_StaffLogin" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_StaffLoginRole_StaffLogin1" ManuallyRouted="false" />
+        <AssociationConnector Association="MamtaNetralayModel.FK_State_StaffLogin" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

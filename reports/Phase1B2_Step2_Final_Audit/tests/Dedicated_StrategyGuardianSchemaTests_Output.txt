@@ -1,0 +1,27 @@
+﻿Build started 19-11-2026 3.37.36 PM.
+Test run for D:\code\MyTradeLab\tests\MyTradeLab.Api.Tests\bin\Debug\net472\MyTradeLab.Api.Tests.dll (.NETFramework,Version=v4.7.2)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET Framework 4.8.9363.0)
+[xUnit.net 00:00:03.31]   Discovering: MyTradeLab.Api.Tests
+[xUnit.net 00:00:03.61]   Discovered:  MyTradeLab.Api.Tests
+[xUnit.net 00:00:03.62]   Starting:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.StrategyGuardianSchemaTests.TestDatabase_ActualMyTradeLabContext_DeletingStrategyVersionWithAudit_IsRejected [8 s]
+[xUnit.net 00:00:13.49]   Finished:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.StrategyGuardianSchemaTests.TestDatabase_ActualMyTradeLabContext_CanInsertAndRetrieveStrategyRuleAndAudit [72 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianSchemaTests.TestDatabase_ActualMyTradeLabContext_CanInsertAndRetrieveInterpretationLog [20 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianSchemaTests.TestDatabase_ActualMyTradeLabContext_PreservesActiveVersionNullOnLegacy [410 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianSchemaTests.TestDatabase_ActualMyTradeLabContext_CanQueryBackfilledStrategyVersions [224 ms]
+
+Test Run Successful.
+Total tests: 5
+     Passed: 5
+ Total time: 16.7776 Seconds
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:17.94

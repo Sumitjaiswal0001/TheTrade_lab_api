@@ -1,0 +1,50 @@
+﻿Build started 19-11-2026 3.37.00 PM.
+Test run for D:\code\MyTradeLab\tests\MyTradeLab.Api.Tests\bin\Debug\net472\MyTradeLab.Api.Tests.dll (.NETFramework,Version=v4.7.2)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET Framework 4.8.9363.0)
+[xUnit.net 00:00:03.28]   Discovering: MyTradeLab.Api.Tests
+[xUnit.net 00:00:03.59]   Discovered:  MyTradeLab.Api.Tests
+[xUnit.net 00:00:03.60]   Starting:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_PastClockSkew_FailsValidation [1 s]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_HashAndVerify_PBKDF2_SuccessfullyVerifies [1 s]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_LegacyPlaintextPassword_BackwardCompatibleVerification [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.BulkImport_SuperAdmin_CanAccessAnyAccount [8 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.BulkImport_CrossAccountAccess_ForbiddenForRegularUser [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_WrongPassword_PBKDF2_FailsVerification [1 s]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.ClaimsPrincipal_ExtractsIdentityAndRoles_Accurately [2 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_Verifies_SHA1_BackwardCompatibility [228 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_ShortKey_ThrowsArgumentException [2 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.LoginRateLimiter_DifferentIPs_AreIsolated [8 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.ClaimsPrincipal_SuperAdminRole_IdentifiedCorrectly [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_DifferentSigningKey_FailsValidation [2 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_EmptyToken_Rejected [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_MalformedToken_Rejected [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_Rejects_InvalidIterationBounds_And_Malformed [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_WithinClockSkew_PassesValidation [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.BulkImport_StampsCreatedBy_FromAuthenticatedCaller_NotClientPayload [31 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_LegacyPlaintext_IdentifiedCorrectly [812 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_InvalidIssuer_FailsValidation [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_TamperedPayload_FailsValidation [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_ExpiredToken_FailsValidation [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_MissingOrWeakKey_FailsClosed_ThrowsInvalidOperationException [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_GeneratesAndValidates_ValidToken_Successfully [20 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_KeyRotation_InvalidatesPreviouslyIssuedTokens [1 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.LoginRateLimiter_LoginControllerKeying_ExactContract_Verified [2 ms]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.TokenService_TamperedSignature_FailsValidation [1 ms]
+[xUnit.net 00:00:11.18]   Finished:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.PasswordSecurityService_Generates_PBKDF2_SHA256_Format [2 s]
+  Passed MyTradeLab.Api.Tests.AuthSecurityTests.LoginRateLimiter_Throttles_After_5_Failures [1 ms]
+
+Test Run Successful.
+Total tests: 28
+     Passed: 28
+ Total time: 12.9373 Seconds
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:14.26

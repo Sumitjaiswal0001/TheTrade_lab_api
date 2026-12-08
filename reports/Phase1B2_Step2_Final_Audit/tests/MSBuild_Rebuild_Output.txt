@@ -1,0 +1,326 @@
+﻿Microsoft (R) Build Engine version 16.11.6+a918ceb31 for .NET Framework
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Building the projects in this solution one at a time. To enable parallel build, please add the "-m" switch.
+Build started 19-11-2026 3.36.26 PM.
+Project "D:\code\MyTradeLab\api\ProjectAPI.sln" on node 1 (Rebuild target(s)).
+ValidateSolutionConfiguration:
+  Building solution configuration "Debug|Any CPU".
+Project "D:\code\MyTradeLab\api\ProjectAPI.sln" (1) is building "D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj" (2) on node 1 (Rebuild target(s)).
+CoreClean:
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.dll.config".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Antlr3.Runtime.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.CrystalReports.Engine.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.ReportSource.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.Shared.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.SqlServer.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Web.Infrastructure.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.Bson.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Project.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Buffers.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Memory.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Net.Http.Formatting.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Numerics.Vectors.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Runtime.CompilerServices.Unsafe.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Threading.Tasks.Extensions.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Cors.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Helpers.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.Cors.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.WebHost.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Mvc.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Optimization.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Razor.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Deployment.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Razor.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\WebGrease.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Project.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Project.dll.config".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.SqlServer.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.Bson.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.Bson.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Buffers.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Memory.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Net.Http.Formatting.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Numerics.Vectors.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Runtime.CompilerServices.Unsafe.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Threading.Tasks.Extensions.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Helpers.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.Cors.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.WebHost.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Mvc.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Razor.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Deployment.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Razor.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Optimization.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Antlr3.Runtime.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.Core.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.SystemWeb.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Cors.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Host.SystemWeb.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Security.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Owin.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.Core.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.Core.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.SystemWeb.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.SystemWeb.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Cors.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Host.SystemWeb.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Security.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\BouncyCastle.Crypto.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\ICSharpCode.SharpZipLib.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OOXML.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXml4Net.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXmlFormats.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OOXML.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OOXML.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXml4Net.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXml4Net.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXmlFormats.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\ICSharpCode.SharpZipLib.pdb".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\ICSharpCode.SharpZipLib.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\bin\BouncyCastle.Crypto.xml".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.csproj.AssemblyReference.cache".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.csproj.CoreCompileInputs.cache".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.csproj.CopyComplete".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.dll".
+  Deleting file "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.pdb".
+Project "D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj" (2) is building "D:\code\MyTradeLab\api\Project\Project.csproj" (3:2) on node 1 (Clean target(s)).
+CoreClean:
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll.config".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\Project.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.SqlServer.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.SqlServer.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\Newtonsoft.Json.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\Newtonsoft.Json.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\BouncyCastle.Crypto.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\ICSharpCode.SharpZipLib.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OOXML.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXml4Net.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXmlFormats.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OOXML.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OOXML.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXml4Net.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXml4Net.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXmlFormats.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\ICSharpCode.SharpZipLib.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\ICSharpCode.SharpZipLib.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\bin\Debug\BouncyCastle.Crypto.xml".
+  Deleting file "D:\code\MyTradeLab\api\Project\obj\Debug\Project.dll".
+  Deleting file "D:\code\MyTradeLab\api\Project\obj\Debug\Project.pdb".
+  Deleting file "D:\code\MyTradeLab\api\Project\obj\Debug\Project.csproj.AssemblyReference.cache".
+  Deleting file "D:\code\MyTradeLab\api\Project\obj\Debug\Project.csproj.CoreCompileInputs.cache".
+  Deleting file "D:\code\MyTradeLab\api\Project\obj\Debug\Project.csproj.CopyComplete".
+EntityClean:
+  Successfully cleaned the output for EDMX file 'MamtaNetralay.edmx'.
+  Successfully cleaned the output for 1 EDMX files.
+Done Building Project "D:\code\MyTradeLab\api\Project\Project.csproj" (Clean target(s)).
+Project "D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj" (2) is building "D:\code\MyTradeLab\api\Project\Project.csproj" (3:3) on node 1 (default targets).
+EntityDeployNonEmbeddedResources:
+Skipping target "EntityDeployNonEmbeddedResources" because it has no outputs.
+EntityDeployEmbeddedResources:
+  Processing 1 EDMX files.
+  Starting to process input file 'MamtaNetralay.edmx'.
+  Finished processing input file 'MamtaNetralay.edmx'.
+  Finished processing 1 EDMX files.
+GenerateTargetFrameworkMonikerAttribute:
+Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+CoreCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:DEBUG;TRACE /highentropyva+ /reference:D:\code\MyTradeLab\api\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.dll /reference:D:\code\MyTradeLab\api\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll /reference:D:\code\MyTradeLab\api\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll /reference:D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Microsoft.CSharp.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /reference:D:\code\MyTradeLab\api\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.ComponentModel.DataAnnotations.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Configuration.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Drawing.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.IO.Compression.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.IO.Compression.FileSystem.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Net.Http.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Runtime.Serialization.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Security.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.Linq.dll" /debug+ /debug:full /filealign:512 /optimize- /out:obj\Debug\Project.dll /subsystemversion:6.00 /resource:obj\Debug\edmxResourcesToEmbed\MamtaNetralay.csdl,MamtaNetralay.csdl /resource:obj\Debug\edmxResourcesToEmbed\MamtaNetralay.msl,MamtaNetralay.msl /resource:obj\Debug\edmxResourcesToEmbed\MamtaNetralay.ssdl,MamtaNetralay.ssdl /target:library /utf8output /deterministic+ /langversion:7.3 App.cs AppData.cs Backup.cs City.cs Class1.cs Company.cs ConstantData.cs ConstantString.cs CryptoEngine.cs CryptoJs.cs Database.cs Department.cs Designation.cs District.cs Enumerator.cs LoginLog.cs MamtaNetralay.Context.cs MamtaNetralay.cs MamtaNetralay.Designer.cs Menu.cs ModalClasses.cs Page.cs PageGroup.cs Properties\AssemblyInfo.cs Role.cs RoleMenu.cs Staff.cs StaffLogin.cs StaffLoginRole.cs State.cs StateMaster.cs TradingAccount.cs Trade.cs AccountRule.cs MyTradeLabEntities.cs ExecutionGuard.cs Security\AuthTokenService.cs Security\PasswordSecurityService.cs Security\LoginRateLimiter.cs RiskEngine.cs BulkImportEngine.cs Mt5CsvParser.cs ExcelImportEngine.cs TradeReconciliationEngine.cs MetaApiAccount.cs Mt5Deal.cs Mt5Order.cs Mt5Position.cs AccountSnapshot.cs SyncHistory.cs MetaApi\MetaApiConfiguration.cs MetaApi\MetaApiCredentialCrypto.cs MetaApi\MetaApiModels.cs MetaApi\MetaApiTradeAggregationEngine.cs MetaApi\MetaApiAnalyticsEngine.cs DeltaExchangeAccount.cs DeltaExchangeFill.cs DeltaExchangePosition.cs DeltaExchange\DeltaExchangeCredentialCrypto.cs DeltaExchange\DeltaExchangeModels.cs DeltaExchange\DeltaExchangeReconciliationEngine.cs Strategy.cs StrategyVersion.cs StrategyRule.cs StrategyVersionAudit.cs StrategyInterpretationLog.cs Gemini\AiTradeReviewDto.cs Gemini\AiWeeklyDebriefDto.cs Gemini\AiChatResponseDto.cs Gemini\AiGatewayDtos.cs PreMarketPlan.cs Reflection.cs StudyEntry.cs TradingGoal.cs SystemChecklistCriterion.cs "obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs"
+  CompilerServer: server - server processed compilation - 5cf8ef5c-8649-4cc3-a9fe-ca8fc96f01c7
+_CopyFilesMarkedCopyLocal:
+  Copying file from "D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\ICSharpCode.SharpZipLib.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.SqlServer.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\Newtonsoft.Json.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\BouncyCastle.Crypto.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OOXML.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXml4Net.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXmlFormats.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\Newtonsoft.Json.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.SqlServer.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.pdb" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\EntityFramework.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.pdb" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OOXML.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OOXML.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.pdb" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXml4Net.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.pdb" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXmlFormats.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\NPOI.OpenXml4Net.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.pdb" to "D:\code\MyTradeLab\api\Project\bin\Debug\ICSharpCode.SharpZipLib.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\ICSharpCode.SharpZipLib.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.xml" to "D:\code\MyTradeLab\api\Project\bin\Debug\BouncyCastle.Crypto.xml".
+  Creating "D:\code\MyTradeLab\api\Project\obj\Debug\Project.csproj.CopyComplete" because "AlwaysCreate" was specified.
+_CopyAppConfigFile:
+  Copying file from "D:\code\MyTradeLab\api\Project\App.Config" to "D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll.config".
+CopyFilesToOutputDirectory:
+  Copying file from "D:\code\MyTradeLab\api\Project\obj\Debug\Project.dll" to "D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll".
+  Project -> D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll
+  Copying file from "D:\code\MyTradeLab\api\Project\obj\Debug\Project.pdb" to "D:\code\MyTradeLab\api\Project\bin\Debug\Project.pdb".
+Done Building Project "D:\code\MyTradeLab\api\Project\Project.csproj" (default targets).
+GenerateTargetFrameworkMonikerAttribute:
+Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+CoreCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:DEBUG;TRACE /highentropyva+ /reference:D:\code\MyTradeLab\api\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll /reference:D:\code\MyTradeLab\api\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.dll /reference:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.CrystalReports.Engine.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.ClientDoc.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.CommLayer.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.CommonControls.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.CommonObjectModel.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.Controllers.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.CubeDefModel.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.DataDefModel.dll" /reference:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.DataSetConversion.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.ObjectFactory.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.Prompting.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.ReportDefModel.dll" /link:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.XmlSerialize.dll" /reference:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportSource.dll" /reference:"C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.Shared.dll" /reference:D:\code\MyTradeLab\api\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll /reference:D:\code\MyTradeLab\api\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll /reference:D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.Core.2.4.3\lib\net45\Microsoft.AspNet.SignalR.Core.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.SystemWeb.2.4.3\lib\net45\Microsoft.AspNet.SignalR.SystemWeb.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Microsoft.CSharp.dll" /reference:D:\code\MyTradeLab\api\packages\Microsoft.Owin.Cors.2.1.0\lib\net45\Microsoft.Owin.Cors.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.Owin.2.1.0\lib\net45\Microsoft.Owin.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.Owin.Host.SystemWeb.2.1.0\lib\net45\Microsoft.Owin.Host.SystemWeb.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.Owin.Security.2.1.0\lib\net45\Microsoft.Owin.Security.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /reference:D:\code\MyTradeLab\api\packages\Newtonsoft.Json.Bson.1.0.2\lib\net45\Newtonsoft.Json.Bson.dll /reference:D:\code\MyTradeLab\api\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.dll /reference:D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.dll /reference:D:\code\MyTradeLab\api\packages\Owin.1.0\lib\net40\Owin.dll /reference:D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll /reference:D:\code\MyTradeLab\api\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.ComponentModel.DataAnnotations.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Configuration.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Drawing.dll" /reference:D:\code\MyTradeLab\api\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Net.Http.dll" /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Client.6.0.0\lib\net45\System.Net.Http.Formatting.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Net.Http.WebRequest.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Numerics.dll" /reference:D:\code\MyTradeLab\api\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll /reference:D:\code\MyTradeLab\api\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Runtime.Serialization.dll" /reference:D:\code\MyTradeLab\api\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Web.Abstractions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Web.ApplicationServices.dll" /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Cors.5.3.0\lib\net45\System.Web.Cors.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Web.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Web.Entity.dll" /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.Helpers.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Cors.5.3.0\lib\net45\System.Web.Http.Cors.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Core.5.3.0\lib\net45\System.Web.Http.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.WebHost.5.3.0\lib\net45\System.Web.Http.WebHost.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Mvc.5.3.0\lib\net45\System.Web.Mvc.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Razor.3.3.0\lib\net45\System.Web.Razor.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Web.Routing.dll" /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Deployment.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.dll /reference:D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Razor.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.Linq.dll" /reference:D:\code\MyTradeLab\api\packages\WebGrease.1.6.0\lib\WebGrease.dll /reference:D:\code\MyTradeLab\api\ProjectAPI\bin\Zen.Barcode.Core.dll /debug+ /debug:full /optimize- /out:obj\Debug\ProjectAPI.dll /subsystemversion:6.00 /target:library /utf8output /langversion:7.3 App_Start\BundleConfig.cs App_Start\FilterConfig.cs App_Start\RouteConfig.cs App_Start\WebApiConfig.cs Areas\HelpPage\ApiDescriptionExtensions.cs Areas\HelpPage\App_Start\HelpPageConfig.cs Areas\HelpPage\Controllers\HelpController.cs Areas\HelpPage\HelpPageAreaRegistration.cs Areas\HelpPage\HelpPageConfigurationExtensions.cs Areas\HelpPage\ModelDescriptions\CollectionModelDescription.cs Areas\HelpPage\ModelDescriptions\ComplexTypeModelDescription.cs Areas\HelpPage\ModelDescriptions\DictionaryModelDescription.cs Areas\HelpPage\ModelDescriptions\EnumTypeModelDescription.cs Areas\HelpPage\ModelDescriptions\EnumValueDescription.cs Areas\HelpPage\ModelDescriptions\IModelDocumentationProvider.cs Areas\HelpPage\ModelDescriptions\KeyValuePairModelDescription.cs Areas\HelpPage\ModelDescriptions\ModelDescription.cs Areas\HelpPage\ModelDescriptions\ModelDescriptionGenerator.cs Areas\HelpPage\ModelDescriptions\ModelNameAttribute.cs Areas\HelpPage\ModelDescriptions\ModelNameHelper.cs Areas\HelpPage\ModelDescriptions\ParameterAnnotation.cs Areas\HelpPage\ModelDescriptions\ParameterDescription.cs Areas\HelpPage\ModelDescriptions\SimpleTypeModelDescription.cs Areas\HelpPage\Models\HelpPageApiModel.cs Areas\HelpPage\SampleGeneration\HelpPageSampleGenerator.cs Areas\HelpPage\SampleGeneration\HelpPageSampleKey.cs Areas\HelpPage\SampleGeneration\ImageSample.cs Areas\HelpPage\SampleGeneration\InvalidSample.cs Areas\HelpPage\SampleGeneration\ObjectGenerator.cs Areas\HelpPage\SampleGeneration\SampleDirection.cs Areas\HelpPage\SampleGeneration\TextSample.cs Areas\HelpPage\XmlDocumentationProvider.cs Controllers\api\CityController.cs Controllers\api\CompanyController.cs Controllers\api\DepartmentController.cs Controllers\api\DesignationController.cs Controllers\api\DistrictController.cs Controllers\api\MenuController.cs Controllers\api\PageController.cs Controllers\api\PageGroupController.cs Controllers\api\RoleController.cs Controllers\api\RoleMenuController.cs Controllers\api\StaffController.cs Controllers\api\StaffLoginController.cs Controllers\api\StaffLoginRoleController.cs Controllers\api\StateController.cs Controllers\api\TradingAccountController.cs Controllers\api\TradeController.cs Controllers\api\PreMarketPlanController.cs Controllers\api\ReflectionController.cs Controllers\api\StudyController.cs Controllers\api\GoalController.cs Controllers\api\SystemController.cs Controllers\api\Mt5Controller.cs Security\JwtAuthenticationFilter.cs Security\AuthorizeRolesAttribute.cs Controllers\api\AccountRuleController.cs Controllers\api\MarketDataController.cs Controllers\api\AnalyticsController.cs Controllers\api\BacktestController.cs Controllers\api\AiCoachingController.cs Controllers\api\TradesSyncController.cs Controllers\api\RiskAnalyticsController.cs Services\AiChartAnalysisService.cs Services\Risk\MonteCarloEngine.cs Services\TradeReconciliationService.cs Services\MarketDataService.cs Models\MarketData\DataProvenance.cs Models\MarketData\CanonicalCandle.cs Models\MarketData\InstrumentSpecification.cs Services\MarketData\CandleQualityValidator.cs Services\MarketData\TechnicalIndicatorEngine.cs Services\MarketData\InstrumentCapabilityRegistry.cs Services\MarketData\UnifiedMarketDataService.cs Models\Strategy\StrategyAst.cs Services\Strategy\AiStrategyArchitect.cs Services\Strategy\StrategyRuleValidator.cs Services\Strategy\StrategyVersionLifecycleService.cs Services\Mentor\AiTradeMentorService.cs Models\MarketStructure\MarketStructureTypes.cs Services\MarketStructure\IMarketStructureEngine.cs Services\MarketStructure\MarketStructureEngine.cs Controllers\api\MarketStructureController.cs Services\MetaApi\IMetaApiService.cs Services\MetaApi\MetaApiService.cs Services\MetaApi\MetaApiAccountService.cs Services\MetaApi\MetaApiSyncService.cs Controllers\api\MetaApiController.cs Services\DeltaExchange\IDeltaExchangeService.cs Services\DeltaExchange\DeltaExchangeService.cs Services\DeltaExchange\DeltaExchangeAccountService.cs Services\DeltaExchange\DeltaExchangeBackgroundPoller.cs Services\DeltaExchange\DeltaExchangeSyncService.cs Services\DeltaExchange\DeltaExchangeWebSocketService.cs Controllers\api\DeltaExchangeController.cs Services\Gemini\IGeminiAiService.cs Services\Gemini\GeminiAiService.cs Services\Gemini\IGeminiChatService.cs Services\Gemini\GeminiChatService.cs Services\Gemini\IAiGateway.cs Services\Gemini\GeminiAiGateway.cs Controllers\api\AiCoachController.cs Hubs\TradingHub.cs Startup.cs Controllers\HomeController.cs Controllers\ValuesController.cs Global.asax.cs Models\Utils.cs Properties\AssemblyInfo.cs "obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs"
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\StaffLoginController.cs(125,29): warning CS0472: The result of the expression is always 'false' since a value of type 'int' is never equal to 'null' of type 'int?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\StaffLoginController.cs(144,34): warning CS0168: The variable 'ex' is declared but never used [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(59,64): warning CS0472: The result of the expression is always 'true' since a value of type 'int' is never equal to 'null' of type 'int?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(62,64): warning CS0472: The result of the expression is always 'true' since a value of type 'int' is never equal to 'null' of type 'int?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(63,61): warning CS0472: The result of the expression is always 'true' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(64,63): warning CS0472: The result of the expression is always 'true' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(65,63): warning CS0472: The result of the expression is always 'true' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\TradeController.cs(100,82): warning CS0472: The result of the expression is always 'false' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Services\Gemini\GeminiChatService.cs(148,130): warning CS0472: The result of the expression is always 'false' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MetaApiController.cs(144,17): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(256,25): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(300,25): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(366,21): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(372,17): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Services\AiChartAnalysisService.cs(112,61): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Services\MetaApi\MetaApiAccountService.cs(186,52): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+D:\code\MyTradeLab\api\ProjectAPI\Services\MetaApi\MetaApiAccountService.cs(203,46): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  CompilerServer: server - server processed compilation - 8743efb1-6468-4e84-a870-9eb1fb8923c3
+_CopyFilesMarkedCopyLocal:
+  Copying file from "D:\code\MyTradeLab\api\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Antlr3.Runtime.dll".
+  Copying file from "C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.CrystalReports.Engine.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.CrystalReports.Engine.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\BouncyCastle.Crypto.dll".
+  Copying file from "C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportAppServer.DataSetConversion.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll".
+  Copying file from "C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.Shared.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.Shared.dll".
+  Copying file from "C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.ReportSource.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\CrystalDecisions.ReportSource.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.SqlServer.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\ICSharpCode.SharpZipLib.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.SystemWeb.2.4.3\lib\net45\Microsoft.AspNet.SignalR.SystemWeb.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.SystemWeb.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.Core.2.4.3\lib\net45\Microsoft.AspNet.SignalR.Core.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.Core.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.Cors.2.1.0\lib\net45\Microsoft.Owin.Cors.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Cors.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.2.1.0\lib\net45\Microsoft.Owin.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.Host.SystemWeb.2.1.0\lib\net45\Microsoft.Owin.Host.SystemWeb.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Host.SystemWeb.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.Security.2.1.0\lib\net45\Microsoft.Owin.Security.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Security.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.Bson.1.0.2\lib\net45\Newtonsoft.Json.Bson.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.Bson.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Web.Infrastructure.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXml4Net.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OOXML.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXmlFormats.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Owin.1.0\lib\net40\Owin.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Owin.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Buffers.dll".
+  Copying file from "D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Project.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Memory.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Client.6.0.0\lib\net45\System.Net.Http.Formatting.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Net.Http.Formatting.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Runtime.CompilerServices.Unsafe.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Numerics.Vectors.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Threading.Tasks.Extensions.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Cors.5.3.0\lib\net45\System.Web.Cors.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Cors.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.Helpers.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Helpers.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Cors.5.3.0\lib\net45\System.Web.Http.Cors.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.Cors.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Core.5.3.0\lib\net45\System.Web.Http.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Mvc.5.3.0\lib\net45\System.Web.Mvc.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Mvc.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.WebHost.5.3.0\lib\net45\System.Web.Http.WebHost.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.WebHost.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Optimization.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Razor.3.3.0\lib\net45\System.Web.Razor.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Razor.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Deployment.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Deployment.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Razor.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Razor.dll".
+  Copying file from "D:\code\MyTradeLab\api\packages\WebGrease.1.6.0\lib\WebGrease.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\WebGrease.dll".
+  Copying file from "D:\code\MyTradeLab\api\Project\bin\Debug\Project.dll.config" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Project.dll.config".
+  Copying file from "D:\code\MyTradeLab\api\Project\bin\Debug\Project.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Project.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\EntityFramework.SqlServer.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.Bson.1.0.2\lib\net45\Newtonsoft.Json.Bson.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.Bson.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Newtonsoft.Json.Bson.1.0.2\lib\net45\Newtonsoft.Json.Bson.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Newtonsoft.Json.Bson.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OOXML.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OOXML.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OOXML.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXml4Net.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXml4Net.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXml4Net.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\NPOI.2.5.6\lib\net45\NPOI.OpenXmlFormats.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\NPOI.OpenXmlFormats.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\ICSharpCode.SharpZipLib.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\SharpZipLib.1.3.3\lib\net45\ICSharpCode.SharpZipLib.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\ICSharpCode.SharpZipLib.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\BouncyCastle.Crypto.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Buffers.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Client.6.0.0\lib\net45\System.Net.Http.Formatting.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Net.Http.Formatting.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Memory.4.5.5\lib\net461\System.Memory.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Memory.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Numerics.Vectors.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Runtime.CompilerServices.Unsafe.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Threading.Tasks.Extensions.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.Core.2.4.3\lib\net45\Microsoft.AspNet.SignalR.Core.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.Core.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.SystemWeb.2.4.3\lib\net45\Microsoft.AspNet.SignalR.SystemWeb.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.SystemWeb.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.Core.2.4.3\lib\net45\Microsoft.AspNet.SignalR.Core.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.Core.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.SignalR.SystemWeb.2.4.3\lib\net45\Microsoft.AspNet.SignalR.SystemWeb.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.AspNet.SignalR.SystemWeb.pdb".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.2.1.0\lib\net45\Microsoft.Owin.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.Cors.2.1.0\lib\net45\Microsoft.Owin.Cors.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Cors.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.Host.SystemWeb.2.1.0\lib\net45\Microsoft.Owin.Host.SystemWeb.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Host.SystemWeb.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.Owin.Security.2.1.0\lib\net45\Microsoft.Owin.Security.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Microsoft.Owin.Security.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.Helpers.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Helpers.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Core.5.3.0\lib\net45\System.Web.Http.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.Cors.5.3.0\lib\net45\System.Web.Http.Cors.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.Cors.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebApi.WebHost.5.3.0\lib\net45\System.Web.Http.WebHost.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Http.WebHost.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Mvc.5.3.0\lib\net45\System.Web.Mvc.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Mvc.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Razor.3.3.0\lib\net45\System.Web.Razor.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Razor.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Deployment.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Deployment.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.WebPages.3.3.0\lib\net45\System.Web.WebPages.Razor.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.WebPages.Razor.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.xml" to "D:\code\MyTradeLab\api\ProjectAPI\bin\System.Web.Optimization.xml".
+  Copying file from "D:\code\MyTradeLab\api\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\Antlr3.Runtime.pdb".
+  Creating "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.csproj.CopyComplete" because "AlwaysCreate" was specified.
+_CopyAppConfigFile:
+  Copying file from "D:\code\MyTradeLab\api\ProjectAPI\Web.config" to "D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.dll.config".
+CopyFilesToOutputDirectory:
+  Copying file from "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.dll" to "D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.dll".
+  ProjectAPI -> D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.dll
+  Copying file from "D:\code\MyTradeLab\api\ProjectAPI\obj\Debug\ProjectAPI.pdb" to "D:\code\MyTradeLab\api\ProjectAPI\bin\ProjectAPI.pdb".
+Done Building Project "D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj" (Rebuild target(s)).
+Done Building Project "D:\code\MyTradeLab\api\ProjectAPI.sln" (Rebuild target(s)).
+
+Build succeeded.
+
+"D:\code\MyTradeLab\api\ProjectAPI.sln" (Rebuild target) (1) ->
+"D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj" (Rebuild target) (2) ->
+(CoreCompile target) -> 
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\StaffLoginController.cs(125,29): warning CS0472: The result of the expression is always 'false' since a value of type 'int' is never equal to 'null' of type 'int?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\StaffLoginController.cs(144,34): warning CS0168: The variable 'ex' is declared but never used [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(59,64): warning CS0472: The result of the expression is always 'true' since a value of type 'int' is never equal to 'null' of type 'int?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(62,64): warning CS0472: The result of the expression is always 'true' since a value of type 'int' is never equal to 'null' of type 'int?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(63,61): warning CS0472: The result of the expression is always 'true' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(64,63): warning CS0472: The result of the expression is always 'true' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\RoleMenuController.cs(65,63): warning CS0472: The result of the expression is always 'true' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\TradeController.cs(100,82): warning CS0472: The result of the expression is always 'false' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Services\Gemini\GeminiChatService.cs(148,130): warning CS0472: The result of the expression is always 'false' since a value of type 'bool' is never equal to 'null' of type 'bool?' [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MetaApiController.cs(144,17): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(256,25): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(300,25): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(366,21): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Controllers\api\MarketDataController.cs(372,17): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Services\AiChartAnalysisService.cs(112,61): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Services\MetaApi\MetaApiAccountService.cs(186,52): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+  D:\code\MyTradeLab\api\ProjectAPI\Services\MetaApi\MetaApiAccountService.cs(203,46): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [D:\code\MyTradeLab\api\ProjectAPI\ProjectAPI.csproj]
+
+    17 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.53

@@ -1,0 +1,34 @@
+﻿Build started 19-11-2026 3.36.38 PM.
+Test run for D:\code\MyTradeLab\tests\MyTradeLab.Api.Tests\bin\Debug\net472\MyTradeLab.Api.Tests.dll (.NETFramework,Version=v4.7.2)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET Framework 4.8.9363.0)
+[xUnit.net 00:00:04.48]   Discovering: MyTradeLab.Api.Tests
+[xUnit.net 00:00:04.80]   Discovered:  MyTradeLab.Api.Tests
+[xUnit.net 00:00:04.82]   Starting:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.DeleteModel_DisabledSuperAdminRole_DeniedOnGlobalTemplate [8 s]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.JwtAuthentication_DisabledSuperAdminRole_DoesNotHydrateSuperAdminRole [1 s]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.SaveModel_DisabledSuperAdminRole_DeniedOnGlobalTemplate [21 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.SaveModel_ActiveSuperAdmin_AllowedOnGlobalTemplate [32 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.DeleteModel_ActiveSuperAdmin_AllowedOnGlobalTemplate [91 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.JwtAuthentication_DisabledStaffAccount_AuthenticationRejected [10 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.JwtAuthentication_ActiveSuperAdmin_HydratesSuperAdminRole [20 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.SaveModel_OrdinaryUser_AllowedOnOwnModel_DeniedOnOtherUserModel [36 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.DeleteModel_OrdinaryUser_AllowedOnOwnModel_DeniedOnOtherUserModel [27 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.SaveModel_OrdinaryActiveUser_DeniedOnGlobalTemplate [18 ms]
+[xUnit.net 00:00:15.60]   Finished:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.DeleteModel_OrdinaryActiveUser_DeniedOnGlobalTemplate [15 ms]
+  Passed MyTradeLab.Api.Tests.SystemControllerAuthorizationTests.SaveModel_AnonymousOrDisabledCaller_DeniedWithUnauthorized [1 ms]
+
+Test Run Successful.
+Total tests: 12
+     Passed: 12
+ Total time: 19.3764 Seconds
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:21.40

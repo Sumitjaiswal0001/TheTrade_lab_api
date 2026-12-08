@@ -1,0 +1,70 @@
+﻿Build started 19-11-2026 3.37.15 PM.
+Test run for D:\code\MyTradeLab\tests\MyTradeLab.Api.Tests\bin\Debug\net472\MyTradeLab.Api.Tests.dll (.NETFramework,Version=v4.7.2)
+VSTest version 17.11.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET Framework 4.8.9363.0)
+[xUnit.net 00:00:02.80]   Discovering: MyTradeLab.Api.Tests
+[xUnit.net 00:00:03.13]   Discovered:  MyTradeLab.Api.Tests
+[xUnit.net 00:00:03.14]   Starting:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_Concurrent_RuleUpdate_Vs_DraftToPendingReview_Race [10 s]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_NonAdminActor_CannotElevatePrivilege_ServerAuthorizationEnforced [68 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_Concurrent_ConflictingTransitions_SerializedAndConsistent [80 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_UnsupportedRuleType_ReturnsUnsupportedRuleError [12 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_DraftToPendingReview_WithInvalidRules_IsRejected [38 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_ValidEmaCrossRule_PassesSuccessfully [15 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_ExclusiveLockContention_SerializedSafely [724 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ActivateVersion_VersionStrategyMismatch_Rejected [103 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.LifecycleService_AuditRecordCreatedOnSuccess [69 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_IllegalTransition_ArchivedToActive_IsRejected [54 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateVersion_ValidVersionWithRules_Passes [2 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_ArchivedState_IsTerminal [59 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.RuleImmutability_AttemptToModifyRulesOnDraft_Succeeds [65 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_DisabledStaffLogin_CannotObtainSuperAdmin_Denied [75 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_EmptyRuleSet_ReturnsStrategyEmptyError [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_SupersededState_IsImmutable [55 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateVersion_InvalidDirectionBias_Fails [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_PendingReviewToApproved_WhenUnauthorized_IsRejected [56 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_LegacyReviewRequired_IsImmutable [51 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ActivateVersion_AtomicSupersession_OfPreviousActiveVersion [119 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_IllegalTransition_SupersededToActive_IsRejected [50 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.LifecycleService_NoAuditRecordCreatedOnFailure [201 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_Concurrent_SimultaneousActivations_OfTwoVersions_MaintainsSingleActivePointer [114 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_InvalidTimeframe_ReturnsValidationError [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_AuditHistory_ConsistencyAfterOperations [89 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_NullOwner_GlobalTemplate_AllowedForSuperAdmin [52 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.RuleImmutability_AttemptToModifyRulesOnNonDraft_Rejected [56 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_InvalidParameterType_ReturnsValidationError [6 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_ContradictoryRules_DetectsContradiction [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_PendingReviewToApproved_WhenAuthorized_Succeeds [59 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_ActiveVersionPointer_AndMetadataIntegrity [68 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_MissingRequiredParameter_ReturnsValidationError [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_ValidRsiThresholdRule_PassesSuccessfully [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_MultipleValidRules_PassesCleanly [2 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_DuplicateRuleId_ReturnsValidationError [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ActivateVersion_ApprovedToActive_Succeeds_UpdatesStrategyActiveVersionId [65 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_Concurrent_Activation_Vs_Pause_MaintainsStateConsistency [92 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_ParameterValidationAndRollback_HandledGracefully [3 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_CrossUserAccess_TransitionAndRuleUpdate_Rejected [50 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_WarningsDistinctFromErrors_IsValidRemainsTrue [2 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_OutOfRangeParameter_ReturnsValidationError [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_IllegalTransition_DraftToActive_IsRejected [49 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ValidateRules_NonMutation_DoesNotModifyInputObjects [1 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.PauseActiveVersion_ActiveToPaused_Succeeds_ClearsActiveVersionId [76 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.ActivateVersion_ActiveToSuperseded_WhenNewVersionActivated_Succeeds [102 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.TransitionState_DraftToPendingReview_WithValidRules_Succeeds [58 ms]
+[xUnit.net 00:00:16.61]   Finished:    MyTradeLab.Api.Tests
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.LifecycleService_CrossUserOwnership_Rejected [51 ms]
+  Passed MyTradeLab.Api.Tests.StrategyGuardianLifecycleTests.Lifecycle_NullOwner_GlobalTemplate_AccessRejectedForNormalUser [67 ms]
+
+Test Run Successful.
+Total tests: 48
+     Passed: 48
+ Total time: 19.7107 Seconds
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:20.76

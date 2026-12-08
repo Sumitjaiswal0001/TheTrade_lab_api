@@ -1,0 +1,77 @@
+## .NET & Visual Studio
+**/bin/
+**/obj/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.dbmdl
+.vs/
+TestResults/
+*.DotSettings.user
+packages/
+api/packages/
+
+## Node & Angular (Both legacy and modern; .angular/ has its own separate Git repo)
+.angular/
+node_modules/
+**/node_modules/
+src/frontend/node_modules/
+src/frontend/.angular/
+src/frontend/dist/
+dist/
+tmp/
+out-tsc/
+bazel-out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Environment, Configuration & Secrets
+.env
+.env.*
+!.env.example
+appsettings*.local.json
+appsettings.Production.json
+secrets.json
+secrets.config
+api/**/secrets.config
+*.pfx
+*.pem
+*.key
+.angular/src/assets/env.json
+.angular/src/assets/env.*.json
+.angular/src/assets/env.js
+.angular/src/assets/env.*.js
+.angular/src/assets/**/env.js
+.angular/src/assets/**/env.*.js
+!.angular/src/assets/env.template.js
+!.angular/src/assets/**/env.template.js
+src/assets/env.json
+src/assets/env.*.json
+src/assets/env.js
+src/assets/env.*.js
+!src/assets/env.template.js
+
+## Databases & Local Storage
+*.mdf
+*.ldf
+*.ndf
+*.sqlite
+*.db
+*.bak
+backups/
+publish/
+
+## Logs & Temp files
+*.log
+*.tmp
+logs/
+.system_generated/
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
